@@ -80,6 +80,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |              |              |             | [SSD diagnostic<br/>tolling](https://github.com/Azure/SONiC/pull/378) |
 |              |              |             | [Management<br/>Framework](https://github.com/Azure/SONiC/pull/436) |
 |              |              |             | [Multi-DB optimization-Part 1](https://github.com/Azure/SONiC/blob/master/doc/database/multi_database_instances.md) |
+|              |              |  | [NAT](https://github.com/Azure/SONiC/pull/390)  |
 |              |              |  | [Sub-port support](https://github.com/Azure/SONiC/pull/420)  |
 |              |              |             | [Build time<br/>improvements](https://github.com/Azure/SONiC/pull/419) |
 |              |              |  | [Egress mirroring and<br/>ACL action support check via SAI](https://github.com/Azure/SONiC/pull/411) |
