@@ -11,10 +11,10 @@ We track the progress of 202006 release in detail here.
 | Consistent ECMP support  | 04/28/20     | Microsoft   |  |   |   |  |
 | Container warm restart (BGP/TeamD/SWSS/SyncD)    |      | Microsoft   |  |   |   |  |
 | [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7)  | 04/14/20     | Dell   |  |   |   |  |
-| Debian 10 upgrade, base image,driver     |      | MSFT/MLNX/BRCM   |  |   |   |  |
+| Debian 10 upgrade, base image,driver     |      | MSFT/MLNX/BRCM   |  |   |   |[4117](https://github.com/Azure/sonic-buildimage/pull/4117) - Merged <br>[4425](https://github.com/Azure/sonic-buildimage/pull/4425) - Merged  |
 | Dynamic headroom calculation      |   Ready for review   |    |  |   |   |  |
 | Dynamic port break      |     |  LinkedIn  |  |   |   |  |
-| Egress shaping (port, queue)      | 03/17/20    | Broadcom LinkedIn  |  |   |   |  |
+| Egress shaping (port, queue)      | 03/17/20    | Broadcom LinkedIn  |  |   |   |[1296](https://github.com/Azure/sonic-swss/pull/1296) - Review<br>[991](https://github.com/Azure/sonic-swss/pull/991) - Merged<br>[535](https://github.com/Azure/SONiC/pull/535) - Old HLD PR|
 | EVPN/VXLAN      | 05/12/20    |  Broadcom  |  |   |   |  |
 | Flow-based Services (incl. packet DSCP remark)      |     |  Broadcom  |  |   |   |  |
 | FRR BGP NBI (Dell)      | 05/01/20    |  Broadcom/Dell  |  |   |   |  |
