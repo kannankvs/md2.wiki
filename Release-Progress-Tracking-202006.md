@@ -11,7 +11,7 @@ We track the progress of 202006 release in detail here.
 | Consistent ECMP support  | 04/28/20     | Microsoft   |  |   |   |  |
 | Container warm restart (BGP/TeamD/SWSS/SyncD)    |      | Microsoft   |  |   |   |  |
 | [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7)  | 04/14/20     | Dell   |  |   |   |  |
-| Debian 10 upgrade, base image,driver     |      | MSFT/MLNX/BRCM   |  |   |   |[145](https://github.com/Azure/sonic-linux-kernel/pull/145) - ready for approval<br>[4711](https://github.com/Azure/sonic-buildimage/pull/4711)|
+| Debian 10 upgrade, base image,driver     |      | MSFT/MLNX/BRCM   |  |   |   |[145](https://github.com/Azure/sonic-linux-kernel/pull/145) - ready for approval<br> [4711](https://github.com/Azure/sonic-buildimage/pull/4711)|
 | Dynamic headroom calculation      |   Ready for review   |    |  |   |   |  |
 | Dynamic port break      |     |  LinkedIn  |  |   |   |  |
 | Egress shaping (port, queue)      | 03/17/20    | Broadcom LinkedIn  |  |   |   |[1296](https://github.com/Azure/sonic-swss/pull/1296) - Review<br>[991](https://github.com/Azure/sonic-swss/pull/991) - Merged<br>[535](https://github.com/Azure/SONiC/pull/535) - Old HLD PR|
@@ -38,7 +38,7 @@ We track the progress of 202006 release in detail here.
 | Port Mirroring      | 03/24/20    |  Broadcom  |  |   |   |[1314](https://github.com/Azure/sonic-swss/pull/1314)<br>[936](https://github.com/Azure/sonic-utilities/pull/936)|
 | [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c)       | Ready for review    |  Mellanox  |  |   |   |  |
 | Pytest 100% moved from ansible to Pytest       |     |  MSFT/MLNX  |  |   |   |  |
-| [RADIUS AAA](https://github.com/Azure/SONiC/pull/500)| 10/29/19    |  Broadcom  |  |   |   |[4220](https://github.com/Azure/sonic-buildimage/pull/4220)<br>[830](https://github.com/Azure/sonic-utilities/pull/830|
+| [RADIUS AAA](https://github.com/Azure/SONiC/pull/500)| 10/29/19    |  Broadcom  |  |   |   |[4220](https://github.com/Azure/sonic-buildimage/pull/4220)<br>[830](https://github.com/Azure/sonic-utilities/pull/830)|
 | SPytest      | 05/26/20    |  Broadcom  |  |   |   |[1533](https://github.com/Azure/sonic-mgmt/pull/1533)|
 | Static Anycast Gateway      | 04/21/20    |  Broadcom  |  |   |   |  |
 | System health and system LED      |  Ready in 2 weeks 5/26   |  Mellanox  |  |   |   |  |
