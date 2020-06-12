@@ -1,6 +1,6 @@
 We track the progress of 202006 release in detail here. 
 
-| Feature                                                 | HLD<br/>Review<br/>Date | Contributor| Code Review Owner        | Code Review Date | 202006  Release | PR Link & Status of PR                                                     |
+| Feature | HLD<br/>Review<br/>Date | Contributor| Code Review Owner        | Code Review Date | 202006  Release | PR Link & Status of PR                                                     |
 | ------------------------------------------------------- | --------------------- | -----------|-----------| ------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | [AAA improvement ](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) | 04/07/20     | Dell   |  |   |   |  |
 | ACL-based rate limiting, Mirroring, L2  |      | Broadcom   |  |   |   |  |
