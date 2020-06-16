@@ -25,6 +25,7 @@ We track the progress of 202006 release in detail here.
 | Kernel programming performance enhancement      | 04/27/20    |  Broadcom  |  |   |   |  |
 | Kubernetes (docker to be controlled by Kubernetes)       | Best Effort    |  Microsoft  |  |   |   |  |
 | L2 Dot1Q tunneling support       |     |  Microsoft  |  |   |   |  |
+| L2 functional and performance enhancements|     |Broadcom |  |   |   |[885](https://github.com/Azure/sonic-swss/pull/885) - Reviewed, Awaiting Approval<br>[529](https://github.com/Azure/sonic-utilities/pull/529) - Awaiting Approval<br>[114](https://github.com/Azure/sonic-snmpagent/pull/114) - Merged|
 | Management Framework (Phase 2)      | 04/14/20    |  Broadcom  |  |   |   |  |
 | Management Framework RBAC (Dell)      | 04/21/20    |  Broadcom/Dell  |  |   |   |  |
 | MC-LAG (L2)      | 05/05/20    |  Broadcom  |  |   |   |  |
