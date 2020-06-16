@@ -111,6 +111,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | | | | Kernel programming performance enhancement |
 | | | | Kubernetes (docker to be controlled by Kubernetes) |
 | | | | L2 Dot1Q tunneling support |
+| | | | [L2 functional and performance enhancements](https://github.com/Azure/SONiC/pull/379) |
 | | | | Management Framework (Phase 2) |
 | | | | Management Framework RBAC (Dell) |
 | | | | MC-LAG (L2) |
@@ -162,6 +163,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | | | | IGMP Snooping |
 | | | | Port Mirroring |
 | | | | Storm Control (BUM) |
+| | | | [STP/PVST](https://github.com/Azure/SONiC/pull/386) |
 | | | | UDLD |
 | | | |  |
 | | | | **QoS** |
@@ -192,6 +194,9 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | | | | SNMP Bridge MIBs |
 | | | | BroadView BST |
 | | | | [Inband Flow Analyzer](https://github.com/Azure/SONiC/pull/427) |
+| | | | [Debug Framework](https://github.com/Azure/SONiC/pull/398) |
+| | | | [Error handling enhancements](https://github.com/Azure/SONiC/pull/391) |
+| | | | [Inband Flow Analyzer](https://github.com/Azure/SONiC/pull/427)  |
 | | | |  |
 | | | | **Other** |
 | | | | LinuxPTP |
@@ -205,6 +210,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | | | | Kernel 4.9.189 |
 | | | | Erase System<br/>Configuration files |
 | | | | Core File Manager |
+| | | | [Thresholds (statistics)](https://github.com/Azure/SONiC/pull/429)|
 
 
 
