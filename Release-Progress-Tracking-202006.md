@@ -1,6 +1,6 @@
 We track the progress of 202006 release in detail here. 
 
-| Feature | HLD<br/>Review<br/>Date | Contributor| Code Review Owner| Code Review Date | 202006  Release | PR Link & Status of PR                                                     |
+| Feature | HLD<br/>Review<br/>Date |Owner| Code Review Owner| Code Review Date | 202006  Release | PR Link & Status of PR                                                     |
 | --------------------------------- | --------------------- | -----------|-----------| ------------------------ | --------------------------- | --------------------------------------------------- |
 | [AAA improvement ](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) | 04/07/20     | Dell   |  |   |   |  |
 | ACL-based rate limiting, Mirroring, L2  |      | BRCM|  |   |   |  |
@@ -13,8 +13,8 @@ We track the progress of 202006 release in detail here.
 | [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7)  | 04/14/20     | Dell|  |   |   |  |
 | Debian 10 upgrade, base image,driver     |      | MSFT<br>MLNX<br>BRCM   |  |   |   |[145](https://github.com/Azure/sonic-linux-kernel/pull/145) - ready for approval<br> [4711](https://github.com/Azure/sonic-buildimage/pull/4711)|
 | Dynamic headroom calculation      |   Ready for review   |    |  |   |   |  |
-| Dynamic port break      |     |  LinkedIn  |  |   |   |  |
-| Egress shaping (port, queue)      | 03/17/20    | BRCM<br>LinkedIn  |  |   |   |[1296](https://github.com/Azure/sonic-swss/pull/1296) - Review<br>[991](https://github.com/Azure/sonic-swss/pull/991) - Merged<br>[535](https://github.com/Azure/SONiC/pull/535) - Old HLD PR|
+| Dynamic port break      |     |  LNKD|  |   |   |  |
+| Egress shaping (port, queue)      | 03/17/20    | BRCM<br>LNKD|  |   |   |[1296](https://github.com/Azure/sonic-swss/pull/1296) - Review<br>[991](https://github.com/Azure/sonic-swss/pull/991) - Merged<br>[535](https://github.com/Azure/SONiC/pull/535) - Old HLD PR|
 | EVPN/VXLAN      | 05/12/20    |  BRCM|  |   |   |  |
 | Flow-based Services (incl. packet DSCP remark)      |     |  BRCM|  |   |   |  |
 | FRR BGP NBI (Dell)      | 05/01/20    |  BRCM<br>Dell  |  |   |   |[544](https://github.com/Azure/SONiC/pull/544)|
@@ -31,13 +31,13 @@ We track the progress of 202006 release in detail here.
 | MC-LAG (L2)      | 05/05/20    |  BRCM|  |   |   |  |
 | Multi-ASIC 202006       |     |  MSFT|  |   |   |  |
 | Multi-DB enhancement-Part 2     |     |  Alibaba  |  |   |   |  |
-| ONIE FW tools     |     |  Mellanox  |  |   |   |  |
+| ONIE FW tools     |     |  MLNX|  |   |   |  |
 | PDDF advance to SONiC Platform 2.0, BMC      | 04/07/20    |  BRCM|  |   |   |[4756](https://github.com/Azure/sonic-buildimage/pull/4756)<br>[940](https://github.com/Azure/sonic-utilities/pull/940)<br>[92](https://github.com/Azure/sonic-platform-common/pull/92)|
 | PDK - Platform Development Environment      | Merged    |  BRCM|  |   |   |[3778](https://github.com/Azure/sonic-buildimage/pull/3778)<br>[28](https://github.com/Azure/sonic-platform-pdk-pde/pull/28)|
 | PDK - Platform Driver Development Framework      | Merged    |  BRCM|  |   |   |[3387](https://github.com/Azure/sonic-buildimage/pull/3387)<br>[624](https://github.com/Azure/sonic-utilities/pull/624) - Merged<br>[62](https://github.com/Azure/sonic-platform-common/pull/62) - Merged|
 | Platform APIs move to new APIs * - Continuation      |     |    |  |   |   |  |
 | Port Mirroring      | 03/24/20    |  BRCM|  |   |   |[1314](https://github.com/Azure/sonic-swss/pull/1314)<br>[936](https://github.com/Azure/sonic-utilities/pull/936)|
-| [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c)       | Ready for review    |  Mellanox  |  |   |   |  |
+| [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c)       | Ready for review    |  MLNX|  |   |   |  |
 | Pytest 100% moved from ansible to Pytest       |     |  MSFT<br>MLNX  |  |   |   |  |
 | [RADIUS AAA](https://github.com/Azure/SONiC/pull/500)| 10/29/19    |BRCM|  |   |   |[4220](https://github.com/Azure/sonic-buildimage/pull/4220)<br>[830](https://github.com/Azure/sonic-utilities/pull/830)|
 | SPytest      | 05/26/20    |  BRCM|  |   |   |[1533](https://github.com/Azure/sonic-mgmt/pull/1533)|
