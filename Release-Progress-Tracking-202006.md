@@ -4,7 +4,7 @@ We track the progress of 202006 release in detail here.
 | --------------------------------- | --------------------- | -----------|-----------| ------------------------ | --------------------------- | --------------------------------------------------- |
 | [AAA improvement ](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) | 04/07/20     | Dell   |  |   |   |  |
 | ACL-based rate limiting, Mirroring, L2  |      | BRCM|  |   |   |  |
-| [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/pull/383/files#diff-93861062eace24add663831081adefc8)                        | Done     | Broadcom   | MLNX|   |   | [3385](https://github.com/Azure/sonic-buildimage/pull/3385)  - Closed<br>[3838](https://github.com/Azure/sonic-buildimage/pull/3838) - change requested;<br>[5197](https://github.com/FRRouting/frr/pull/5197) - FRR merge|
+| [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/pull/383/files#diff-93861062eace24add663831081adefc8)                        | Done     | BRCM | MLNX|   |   | [3385](https://github.com/Azure/sonic-buildimage/pull/3385)  - Closed<br>[3838](https://github.com/Azure/sonic-buildimage/pull/3838) - change requested;<br>[5197](https://github.com/FRRouting/frr/pull/5197) - FRR merge|
 | Build Improvements |  10/29/19     | BRCM| Dell|  | | [3292](https://github.com/Azure/sonic-buildimage/pull/3292)  -   Closed. New PR number is unknown<br>[4117](https://github.com/Azure/sonic-buildimage/pull/4117) - Merged<br>[4425](https://github.com/Azure/sonic-buildimage/pull/4425) - Merged |
 | Bulk API for route   |      | MSFT|  |   |   |  |
 | Config Replace  | 04/07/20     | BRCM|  |   |   |  |
