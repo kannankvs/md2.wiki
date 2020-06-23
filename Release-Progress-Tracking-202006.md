@@ -10,7 +10,7 @@ We track the progress of 202006 release in detail here.
 | Config Replace  | 04/07/20     | BRCM|  |   | No |Moving to Backlog |
 | Consistent ECMP support  | 04/28/20     | MSFT|  |   |   |  |
 | Container warm restart (BGP/TeamD/SWSS/SyncD)    |      | MSFT|  |   |   |  |
-| [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7)  | 04/14/20     | Dell|  |   | Yes |Dell is targeting PR to be raised by 06/26|
+| [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7)  | 04/14/20     | Dell|  |06/26/20| Yes |Dell is targeting PR to be raised by 06/26|
 | Debian 10 upgrade, base image,driver     |      | MSFT<br>MLNX<br>BRCM   |  |   | Yes |[145](https://github.com/Azure/sonic-linux-kernel/pull/145) - Ready for approval<br> [4711](https://github.com/Azure/sonic-buildimage/pull/4711) - Request for review|
 | Dynamic headroom calculation|   Ready for review   |    |  |   |   |  |
 | [Dynamic port break](https://github.com/zhenggen-xu/SONiC/blob/1ef4fd1143ef6014d6fd14b431a36a5d201599f1/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md)|     |  LNKD  |  |   | Yes|many files, 95% will be able to check in  |
