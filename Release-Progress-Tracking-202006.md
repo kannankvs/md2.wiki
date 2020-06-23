@@ -2,7 +2,7 @@ We track the progress of 202006 release in detail here.
 
 | Feature  | HLD<br/>Review<br/>Date | Owner| Code<br>Review<br> Owner| Code<br>Review<br>Date | 202006  Release | PR Link &<br> Status of PR                                                     |
 | ----------------------------------- | --------------------- | -----------|-----------| ------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| [AAA improvement ](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) | 04/07/20     | Dell   |  |   |  Yes |PR not available till 06/30|
+| [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA%20Improvements/AAA%20Improvements.md) | 04/07/20     | Dell   |  |   |  Yes |PR not available till 06/30|
 | ACL-based rate limiting, Mirroring, L2  |      | BRCM|  |   | No  |Moving to Backlog|
 | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/pull/383/files#diff-93861062eace24add663831081adefc8)| Done     | BRCM   | MSFT<br>MLNX|   |Yes| [3838](https://github.com/Azure/sonic-buildimage/pull/3838) - change requested;<br>[5197](https://github.com/FRRouting/frr/pull/5197) - FRR merge|
 | Build Improvements |  10/29/19| BRCM| Dell| |Yes | [3292](https://github.com/Azure/sonic-buildimage/pull/3292)  -   Closed. New PR number is unknown<br>[4117](https://github.com/Azure/sonic-buildimage/pull/4117) - Merged<br>[4425](https://github.com/Azure/sonic-buildimage/pull/4425) - Merged |
@@ -17,7 +17,7 @@ We track the progress of 202006 release in detail here.
 | [Egress shaping (port, queue)](https://github.com/Azure/SONiC/blob/41e55d2762e9267454a4910b42a1eb7ad07acda8/doc/qos/scheduler/SONiC_QoS_Scheduler_Shaper.md)| 03/17/20    | BRCM<br>LNKD  |  |   |Yes|[1296](https://github.com/Azure/sonic-swss/pull/1296) - Review<br>[991](https://github.com/Azure/sonic-swss/pull/991) - Merged<br>[535](https://github.com/Azure/SONiC/pull/535) - Old HLD PR|
 | [EVPN/VXLAN](https://github.com/Azure/SONiC/blob/99375a92951eda1579d8610c3b08dca6648a15e2/doc/vxlan/EVPN/EVPN_VXLAN_HLD.md)| 05/12/20    |  BRCM|Dell|   |Yes |[437](https://github.com/Azure/SONiC/pull/437) - Open<br>[339](https://github.com/Azure/sonic-swss-common/pull/339) - Merged<br>[350](https://github.com/Azure/sonic-swss-common/pull/350) - Open<br>[1264](https://github.com/Azure/sonic-swss/pull/1264) - Open<br>[1266](https://github.com/Azure/sonic-swss/pull/1266) - Open<br>[1318](https://github.com/Azure/sonic-swss/pull/1318) - Open<br>[1267](https://github.com/Azure/sonic-swss/pull/1267) - Draft<br>[870](https://github.com/Azure/sonic-utilities/pull/870) - Open  |
 | Flow-based Services (incl. packet DSCP remark)      |     |  BRCM|  |   |   |  |
-| FRR BGP NBI (Dell)      | 05/01/20    |  BRCM<br>Dell  |  |   |Yes|[544](https://github.com/Azure/SONiC/pull/544) - Open|
+| [FRR BGP NBI (Dell)](https://github.com/Azure/SONiC/blob/48e9012c548528b6528745bda9d75b4164e785eb/doc/mgmt/SONiC_Design_Doc_Unified_FRR_Mgmt_Interface.md)| 05/01/20    |  BRCM<br>Dell  |  |   |Yes|[544](https://github.com/Azure/SONiC/pull/544) - Open|
 | FW utils extension: SSD upgrade| Closed on 05/05/20|  MLNX|  |   |   |  |
 | [Gearbox](https://github.com/dan-arsenault/SONiC/blob/b523fcd51a2ba94b672d217f74ea0b84be330d88/doc/gearbox/gearbox_mgr_design.md)| 02/25/20    |  BRCM|  |   |Yes|[347](https://github.com/Azure/sonic-swss-common/pull/347) - In review <br>[931](https://github.com/Azure/sonic-utilities/pull/931) - Merged  |
 | IP Helper|     |  BRCM|  |   | No|Moving to Backlog|
@@ -27,7 +27,7 @@ We track the progress of 202006 release in detail here.
 | L2 Dot1Q tunneling support       |     |  MSFT|  |   |   |  |
 | L2 functional and performance enhancements|     |BRCM|MSFT|   | Yes |[885](https://github.com/Azure/sonic-swss/pull/885) - Reviewed,awaiting approval<br>[529](https://github.com/Azure/sonic-utilities/pull/529) - Awaiting Approval<br>[114](https://github.com/Azure/sonic-snmpagent/pull/114) - Merged|
 | [Management Framework (Phase 2)](https://github.com/Azure/SONiC/blob/34cac1aabdc865fc41cbe064a2ab2442645524b1/doc/mgmt/Management%20Framework.md)| 04/14/20    |  BRCM<br>Dell|Mgmt WG|   | Yes|[18](https://github.com/Azure/sonic-mgmt-framework/pull/18) - Merged<br>[19](https://github.com/Azure/sonic-mgmt-framework/pull/19) - Closed<br>[25](https://github.com/Azure/sonic-mgmt-framework/pull/25) - Closed  |
-| Management Framework RBAC (Dell)| 04/21/20|  BRCM<br>Dell  |  |   | Yes|PR will be not available by 06/30|
+| [Management Framework RBAC (Dell)](https://github.com/Azure/SONiC/blob/48fab9db4f090c5beaea5f7a8fdcb9474d23a4e9/doc/aaa/SONiC%20RBAC.md)| 04/21/20|  BRCM<br>Dell  |  |   | Yes|PR will be not available by 06/30|
 | MC-LAG (L2)| 05/05/20    |  BRCM|Dell|   | No |[596](https://github.com/Azure/SONiC/pull/596) - Open<br>[885](https://github.com/Azure/sonic-swss/pull/885) - Open<br>[529](https://github.com/Azure/sonic-utilities/pull/529) - Open<br> Moving to Backlog|
 | Multi-ASIC 202006|     |  MSFT|  |   |   |  |
 | Multi-DB enhancement-Part 2|     |  Alibaba  |  |   |   |  |
