@@ -2,7 +2,7 @@ We track the progress of 202006 release in detail here.
 
 | Feature  | HLD<br/>Review<br/>Date | Owner| Code<br>Review<br> Owner| Code<br>Review<br>Date | 202006  Release | PR Link &<br> Status of PR                                                     |
 | ----------------------------------- | --------------------- | -----------|-----------| ------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA%20Improvements/AAA%20Improvements.md) | 04/07/20     | Dell   |  |   |  Yes |PR not available till 06/30|
+| [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA%20Improvements/AAA%20Improvements.md) | 04/07/20     | Dell   |  |   |  Yes |PR will be not available by 06/30|
 | ACL-based rate limiting, Mirroring, L2  |      | BRCM|  |   | Moved Out  | |
 | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/pull/383/files#diff-93861062eace24add663831081adefc8)| Done     | BRCM   | MSFT<br>MLNX|   |Yes| [3838](https://github.com/Azure/sonic-buildimage/pull/3838) - change requested;<br>[5197](https://github.com/FRRouting/frr/pull/5197) - FRR merge|
 | Build Improvements |  10/29/19| BRCM| Dell| |Yes | [3292](https://github.com/Azure/sonic-buildimage/pull/3292)  -   Closed. New PR number is unknown<br>[4117](https://github.com/Azure/sonic-buildimage/pull/4117) - Merged<br>[4425](https://github.com/Azure/sonic-buildimage/pull/4425) - Merged |
@@ -11,14 +11,14 @@ We track the progress of 202006 release in detail here.
 | Consistent ECMP support  | 04/28/20     | MSFT|  |   |   |  |
 | Container warm restart (BGP/TeamD/SWSS/SyncD) | ETA: 6/30 | MSFT|  |ETA: 6/30|   |  |
 | [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7)  | 04/14/20     | Dell|  |06/26/20| Yes |Dell is targeting PR to be raised by 06/26|
-| Debian 10 upgrade, base image,driver     |      | MSFT<br>MLNX<br>BRCM |Dell|   | In Progress, exp to be done |[145](https://github.com/Azure/sonic-linux-kernel/pull/145) - Ready for approval<br> [4711](https://github.com/Azure/sonic-buildimage/pull/4711) - Request for review|
+| Debian 10 upgrade, base image,driver     |      | MSFT<br>MLNX<br>BRCM |Dell|   | In Progress, exp to be done |[145](https://github.com/Azure/sonic-linux-kernel/pull/145) - Ready for approval<br> [4711](https://github.com/Azure/sonic-buildimage/pull/4711) - Request for review <br>SyncD should be ready<br>Dell contribute to upgrade all other dockers to 4.10 |
 | [Dynamic headroom calculation](https://github.com/Azure/SONiC/blob/3e4b6865910a2bc74422b46a5d209806ffade978/doc/qos/graphs.flow-chart.md)|   Ready for review   |    |  | ETA:6/24  | |  |
 | [Dynamic port break](https://github.com/zhenggen-xu/SONiC/blob/1ef4fd1143ef6014d6fd14b431a36a5d201599f1/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md)|     |  LNKD  |  |   | Yes|many files, 95% will be able to check in  |
 | [Egress shaping (port, queue)](https://github.com/Azure/SONiC/blob/41e55d2762e9267454a4910b42a1eb7ad07acda8/doc/qos/scheduler/SONiC_QoS_Scheduler_Shaper.md)| 03/17/20    | BRCM<br>LNKD  |  |   |Yes|[1296](https://github.com/Azure/sonic-swss/pull/1296) - Review<br>[991](https://github.com/Azure/sonic-swss/pull/991) - Merged<br>[535](https://github.com/Azure/SONiC/pull/535) - Old HLD PR|
 | [EVPN/VXLAN](https://github.com/Azure/SONiC/blob/99375a92951eda1579d8610c3b08dca6648a15e2/doc/vxlan/EVPN/EVPN_VXLAN_HLD.md)| 05/12/20    |  BRCM|Dell|   |Yes |[437](https://github.com/Azure/SONiC/pull/437) - Open<br>[339](https://github.com/Azure/sonic-swss-common/pull/339) - Merged<br>[350](https://github.com/Azure/sonic-swss-common/pull/350) - Open<br>[1264](https://github.com/Azure/sonic-swss/pull/1264) - Open<br>[1266](https://github.com/Azure/sonic-swss/pull/1266) - Open<br>[1318](https://github.com/Azure/sonic-swss/pull/1318) - Open<br>[1267](https://github.com/Azure/sonic-swss/pull/1267) - Draft<br>[870](https://github.com/Azure/sonic-utilities/pull/870) - Open  |
 | Flow-based Services (incl. packet DSCP remark)      |     |  BRCM|  |   |   |  |
-| [FRR BGP NBI (Dell)](https://github.com/Azure/SONiC/blob/48e9012c548528b6528745bda9d75b4164e785eb/doc/mgmt/SONiC_Design_Doc_Unified_FRR_Mgmt_Interface.md)| 05/01/20    |  BRCM<br>Dell  |  |   |Yes|[544](https://github.com/Azure/SONiC/pull/544) - Open|
-| FW utils extension: SSD upgrade| Closed on 05/05/20|  MLNX|  |   |   |  |
+| [FRR BGP NBI (Dell)](https://github.com/Azure/SONiC/blob/48e9012c548528b6528745bda9d75b4164e785eb/doc/mgmt/SONiC_Design_Doc_Unified_FRR_Mgmt_Interface.md)| 05/01/20    |  BRCM<br>Dell  |  |   |Yes|[544](https://github.com/Azure/SONiC/pull/544) - Open |
+| FW utils extension: SSD upgrade| Closed on 05/05/20|  MLNX|  |   |   | PR will be ready in 6/19 |
 | [Gearbox](https://github.com/dan-arsenault/SONiC/blob/b523fcd51a2ba94b672d217f74ea0b84be330d88/doc/gearbox/gearbox_mgr_design.md)| 02/25/20    |  BRCM|  |   |Yes|[347](https://github.com/Azure/sonic-swss-common/pull/347) - In review <br>[931](https://github.com/Azure/sonic-utilities/pull/931) - Merged  |
 | IP Helper|     |  BRCM|  |   | No|Moving to Backlog|
 | IPv6 Link Local and BGP Unnumbered|     |  BRCM|MSFT|Dell|  Moved Out | |
@@ -37,7 +37,7 @@ We track the progress of 202006 release in detail here.
 | PDK - Platform Driver Development Framework| Merged    |  BRCM|MSFT<br>Dell|   |Yes|[3387](https://github.com/Azure/sonic-buildimage/pull/3387) - Open<br>[624](https://github.com/Azure/sonic-utilities/pull/624) - Merged<br>[62](https://github.com/Azure/sonic-platform-common/pull/62) - Merged|
 | Platform APIs move to new APIs * - Continuation|     |    |  |   |   |  |
 | [Port Mirroring](https://github.com/Azure/SONiC/blob/e8c86d1b3a03d6320727ff148966081869461e4a/doc/SONiC_Port_Mirroring_HLD.md)| 03/24/20    |  BRCM|MSFT|   |Yes|[1314](https://github.com/Azure/sonic-swss/pull/1314) - Open<br>[936](https://github.com/Azure/sonic-utilities/pull/936) - Open|
-| [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c)       | Ready for review    |  MLNX  |MSFT|   |Merged|  |
+| [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c)       | Ready for review    |  MLNX  |MSFT|   |Merged|Code PR in master|
 | Pytest 100% moved from ansible to Pytest|     |  MSFT<br>MLNX  |  |   | 84% done, 8 left  |  |
 | [RADIUS AAA](https://github.com/Azure/SONiC/blob/3edad287edc79ea7e227648cba566a6ce347bf49/doc/aaa/radius_authentication.md)| 10/29/19    |BRCM|  |   |Yes|[4220](https://github.com/Azure/sonic-buildimage/pull/4220) - Open <br>[830](https://github.com/Azure/sonic-utilities/pull/830) - Open|
 | SPytest| 05/26/20    |  BRCM  |MSFT|   |Merged framework and 225 cases|[1533](https://github.com/Azure/sonic-mgmt/pull/1533) - Merged  |
