@@ -23,23 +23,24 @@ We track the progress of 202006 release in detail here.
 | IP Helper      |     |  BRCM|  |   | No|Moving to Backlog|
 | IPv6 Link Local and BGP Unnumbered      |     |  BRCM|MSFT|   |  No |Moving to Backlog|
 | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/blob/f39c72147209aab8fec5deebb965bf4c91a1f876/doc/platform/nlapi/netlink_api_kernel_programming.md)| 04/27/20    |  BRCM|  |   | No |Moving to Backlog|
-| Kubernetes (docker to be controlled by Kubernetes)       | Best Effort    |  MSFT  |  |   |   |  |
-| L2 Dot1Q tunneling support       |     |  MSFT  |  |   |   |  |
-| Management Framework (Phase 2)      | 04/14/20    |  BRCM  |  |   |   |  |
-| Management Framework RBAC (Dell)      | 04/21/20    |  BRCM/Dell  |  |   |   |  |
-| MC-LAG (L2)      | 05/05/20    |  BRCM  |  |   |   |  |
-| Multi-ASIC 202006       |     |  MSFT  |  |   |   |  |
+| Kubernetes (docker to be controlled by Kubernetes)       | Best Effort    |  MSFT|  |   |   |  |
+| L2 Dot1Q tunneling support       |     |  MSFT|  |   |   |  |
+| L2 functional and performance enhancements|     |BRCM|MSFT|   | Yes |[885](https://github.com/Azure/sonic-swss/pull/885) - Reviewed,awaiting approval<br>[529](https://github.com/Azure/sonic-utilities/pull/529) - Awaiting Approval<br>[114](https://github.com/Azure/sonic-snmpagent/pull/114) - Merged|
+| [Management Framework (Phase 2)](https://github.com/Azure/SONiC/blob/34cac1aabdc865fc41cbe064a2ab2442645524b1/doc/mgmt/Management%20Framework.md)| 04/14/20    |  BRCM|Mgmt WG|   | Yes|[18](https://github.com/Azure/sonic-mgmt-framework/pull/18) - Merged<br>[19](https://github.com/Azure/sonic-mgmt-framework/pull/19) - Closed<br>[25](https://github.com/Azure/sonic-mgmt-framework/pull/25) - Closed  |
+| Management Framework RBAC (Dell)| 04/21/20|  BRCM<br>Dell  |  |   | Yes|PR will be not available by 06/30|
+| MC-LAG (L2)      | 05/05/20    |  BRCM|  |   | No |[596](https://github.com/Azure/SONiC/pull/596) - Open<br>[885](https://github.com/Azure/sonic-swss/pull/885) - Open<br>[529](https://github.com/Azure/sonic-utilities/pull/529) - Open<br> Moving to Backlog|
+| Multi-ASIC 202006       |     |  MSFT|  |   |   |  |
 | Multi-DB enhancement-Part 2     |     |  Alibaba  |  |   |   |  |
-| ONIE FW tools     |     |  Mellanox  |  |   |   |  |
-| PDDF advance to SONiC Platform 2.0, BMC      | 04/07/20    |  BRCM  |  |   |   |  |
-| PDK - Platform Development Environment      | Merged    |  BRCM  |  |   |   |  |
-| PDK - Platform Driver Development Framework      | Merged    |  BRCM  |  |   |   |  |
+| ONIE FW tools     |     |  MLNX  |  |   |   |  |
+| PDDF advance to SONiC Platform 2.0, BMC      | 04/07/20|BRCM|MSFT<br>Dell|   | Yes|[4756](https://github.com/Azure/sonic-buildimage/pull/4756) - Open<br>[940](https://github.com/Azure/sonic-utilities/pull/940) - Open<br>[92](https://github.com/Azure/sonic-platform-common/pull/92) - Open|
+| PDK - Platform Development Environment      | Merged    |  BRCM|MSFT<br>Dell|   |Yes|[3778](https://github.com/Azure/sonic-buildimage/pull/3778) - Open<br>[28](https://github.com/Azure/sonic-platform-pdk-pde/pull/28) - Open|
+| PDK - Platform Driver Development Framework      | Merged    |  BRCM|MSFT<br>Dell|   |Yes|[3387](https://github.com/Azure/sonic-buildimage/pull/3387) - Open<br>[624](https://github.com/Azure/sonic-utilities/pull/624) - Merged<br>[62](https://github.com/Azure/sonic-platform-common/pull/62) - Merged|
 | Platform APIs move to new APIs * - Continuation      |     |    |  |   |   |  |
-| Port Mirroring      | 03/24/20    |  BRCM  |  |   |   |  |
-| [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c)       | Ready for review    |  Mellanox  |  |   |   |  |
-| Pytest 100% moved from ansible to Pytest       |     |  MSFT/MLNX  |  |   |   |  |
-| RADIUS AAA      | 10/29/19    |  BRCM  |  |   |   |  |
-| SPytest      | 05/26/20    |  BRCM  |  |   |   |  |
-| Static Anycast Gateway      | 04/21/20    |  BRCM  |  |   |   |  |
-| System health and system LED      |  Ready in 2 weeks 5/26   |  Mellanox  |  |   |   |  |
-| Thermal control        |     |  Mellanox  |  |   |   |  |
+| [Port Mirroring](https://github.com/Azure/SONiC/blob/e8c86d1b3a03d6320727ff148966081869461e4a/doc/SONiC_Port_Mirroring_HLD.md)| 03/24/20    |  BRCM|MSFT|   |Yes|[1314](https://github.com/Azure/sonic-swss/pull/1314) - Open<br>[936](https://github.com/Azure/sonic-utilities/pull/936) - Open|
+| [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c)       | Ready for review    |  MLNX  |  |   |   |  |
+| Pytest 100% moved from ansible to Pytest       |     |  MSFT<br>MLNX  |  |   |   |  |
+| [RADIUS AAA](https://github.com/Azure/SONiC/blob/3edad287edc79ea7e227648cba566a6ce347bf49/doc/aaa/radius_authentication.md)| 10/29/19    |BRCM|  |   |Yes|[4220](https://github.com/Azure/sonic-buildimage/pull/4220) - Open <br>[830](https://github.com/Azure/sonic-utilities/pull/830) - Open|
+| SPytest      | 05/26/20    |  BRCM  |MSFT|   |Yes|[1533](https://github.com/Azure/sonic-mgmt/pull/1533) - Merged  |
+| Static Anycast Gateway      | 04/21/20    |  BRCM  |  |   | No |Moving to Backlog|
+| System health and system LED      |  Ready in 2 weeks 5/26   |  MLNX|  |   |   | |
+| Thermal control        |     |  MLNX|  |   |   | |
