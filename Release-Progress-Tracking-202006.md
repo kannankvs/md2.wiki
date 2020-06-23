@@ -20,7 +20,7 @@ We track the progress of 202006 release in detail here.
 | [FRR BGP NBI (Dell)](https://github.com/Azure/SONiC/blob/48e9012c548528b6528745bda9d75b4164e785eb/doc/mgmt/SONiC_Design_Doc_Unified_FRR_Mgmt_Interface.md)| 05/01/20    |  BRCM<br>Dell  |  |ETA:TBD|Yes|[544](https://github.com/Azure/SONiC/pull/544) - Review<br>Approval<br>Required |
 | FW utils extension: SSD upgrade| Closed on 05/05/20|  MLNX|  | TBD: Any other PR? |   | [4764](https://github.com/Azure/sonic-buildimage/pull/4764) - Merged<br>[4758](https://github.com/Azure/sonic-buildimage/pull/4758) - Merged  |
 | [Gearbox](https://github.com/dan-arsenault/SONiC/blob/b523fcd51a2ba94b672d217f74ea0b84be330d88/doc/gearbox/gearbox_mgr_design.md)| 02/25/20    |  BRCM|  | TBD: Any other PR open?  |Yes|[347](https://github.com/Azure/sonic-swss-common/pull/347) - Merged <br>[931](https://github.com/Azure/sonic-utilities/pull/931) - Merged  |
-| IP Helper|     |  BRCM|  |   | Moving Out| |
+| IP Helper|     |  BRCM|  |   | Moved Out| |
 | IPv6 Link Local and BGP Unnumbered|     |  BRCM|MSFT|Dell|  Moved Out | |
 | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/blob/f39c72147209aab8fec5deebb965bf4c91a1f876/doc/platform/nlapi/netlink_api_kernel_programming.md)| 04/27/20    |  BRCM|  |   | Moved Out | |
 | Kubernetes (docker to be controlled by Kubernetes)       | Best Effort    |  MSFT|  |   |Moved Out|  |
