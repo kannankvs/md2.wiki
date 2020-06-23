@@ -22,7 +22,7 @@ We track the progress of 202006 release in detail here.
 | [Gearbox](https://github.com/dan-arsenault/SONiC/blob/b523fcd51a2ba94b672d217f74ea0b84be330d88/doc/gearbox/gearbox_mgr_design.md)| 02/25/20    |  BRCM|  |   |Yes|[347](https://github.com/Azure/sonic-swss-common/pull/347) - In review <br>[931](https://github.com/Azure/sonic-utilities/pull/931) - Merged  |
 | IP Helper|     |  BRCM|  |   | No|Moving to Backlog|
 | IPv6 Link Local and BGP Unnumbered|     |  BRCM|MSFT|Dell|  Moved Out | |
-| [Kernel programming performance enhancement](https://github.com/Azure/SONiC/blob/f39c72147209aab8fec5deebb965bf4c91a1f876/doc/platform/nlapi/netlink_api_kernel_programming.md)| 04/27/20    |  BRCM|  |   | No |Moving to Backlog|
+| [Kernel programming performance enhancement](https://github.com/Azure/SONiC/blob/f39c72147209aab8fec5deebb965bf4c91a1f876/doc/platform/nlapi/netlink_api_kernel_programming.md)| 04/27/20    |  BRCM|  |   | Moved Out | |
 | Kubernetes (docker to be controlled by Kubernetes)       | Best Effort    |  MSFT|  |   |Moved Out|  |
 | L2 Dot1Q tunneling support       | ETA:July |  MSFT|  |ETA: August|   |  |
 | L2 functional and performance enhancements|     |BRCM|MSFT|   | Yes |[885](https://github.com/Azure/sonic-swss/pull/885) - Reviewed,awaiting approval<br>[529](https://github.com/Azure/sonic-utilities/pull/529) - Awaiting Approval<br>[114](https://github.com/Azure/sonic-snmpagent/pull/114) - Merged|
@@ -42,5 +42,5 @@ We track the progress of 202006 release in detail here.
 | [RADIUS AAA](https://github.com/Azure/SONiC/blob/3edad287edc79ea7e227648cba566a6ce347bf49/doc/aaa/radius_authentication.md)| 10/29/19    |BRCM|  |   |Yes|[4220](https://github.com/Azure/sonic-buildimage/pull/4220) - Open <br>[830](https://github.com/Azure/sonic-utilities/pull/830) - Open|
 | SPytest| 05/26/20    |  BRCM  |MSFT|   |Merged framework and 225 cases|[1533](https://github.com/Azure/sonic-mgmt/pull/1533) - Merged  |
 | Static Anycast Gateway| 04/21/20    |  BRCM  |  |   | Moved out | |
-| System health and system LED|  6/2   |  MLNX|  |   |ETA:6/24| |
+| [System health and system LED](https://github.com/Azure/SONiC/blob/fd9abf13f8aa2a2c2ca241bc9e3a7dde369cae3f/doc/system_health_monitoring/system-health-HLD.md)|  6/2   |  MLNX|  |   |ETA:6/24| |
 | Thermal control|     |  MLNX|Dell|   | Already Merged |[73](https://github.com/Azure/sonic-platform-common/pull/73) - Merged<br>[777](https://github.com/Azure/sonic-utilities/pull/777) - Merged<br>[49](https://github.com/Azure/sonic-platform-daemons/pull/49)- Merged<br>[3949](https://github.com/Azure/sonic-buildimage/pull/3949)- Merged<br>[832](https://github.com/Azure/sonic-utilities/pull/832)- Merged |
