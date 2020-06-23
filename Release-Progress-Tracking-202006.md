@@ -21,8 +21,8 @@ We track the progress of 202006 release in detail here.
 | FW utils extension: SSD upgrade       | Closed on 05/05/20|  MLNX|  |   |   |  |
 | [Gearbox](https://github.com/dan-arsenault/SONiC/blob/b523fcd51a2ba94b672d217f74ea0b84be330d88/doc/gearbox/gearbox_mgr_design.md)| 02/25/20    |  BRCM|  |   |Yes|[347](https://github.com/Azure/sonic-swss-common/pull/347) - In review <br>[931](https://github.com/Azure/sonic-utilities/pull/931) - Merged  |
 | IP Helper      |     |  BRCM|  |   | No|Moving to Backlog|
-| IPv6 Link Local and BGP Unnumbered      |     |  BRCM  |  |   |   |  || Dynamic port break      |     |  BRCM  |  |   |   |  |
-| Kernel programming performance enhancement      | 04/27/20    |  BRCM  |  |   |   |  |
+| IPv6 Link Local and BGP Unnumbered      |     |  BRCM|MSFT|   |  No |Moving to Backlog|
+| [Kernel programming performance enhancement](https://github.com/Azure/SONiC/blob/f39c72147209aab8fec5deebb965bf4c91a1f876/doc/platform/nlapi/netlink_api_kernel_programming.md)| 04/27/20    |  BRCM|  |   | No |Moving to Backlog|
 | Kubernetes (docker to be controlled by Kubernetes)       | Best Effort    |  MSFT  |  |   |   |  |
 | L2 Dot1Q tunneling support       |     |  MSFT  |  |   |   |  |
 | Management Framework (Phase 2)      | 04/14/20    |  BRCM  |  |   |   |  |
