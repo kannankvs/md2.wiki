@@ -15,12 +15,12 @@ We track the progress of 202006 release in detail here.
 | Dynamic headroom calculation      |   Ready for review   |    |  |   |   |  |
 | [Dynamic port break](https://github.com/zhenggen-xu/SONiC/blob/1ef4fd1143ef6014d6fd14b431a36a5d201599f1/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md)|     |  LNKD  |  |   | Yes|many files, 95% will be able to check in  |
 | [Egress shaping (port, queue)](https://github.com/Azure/SONiC/blob/41e55d2762e9267454a4910b42a1eb7ad07acda8/doc/qos/scheduler/SONiC_QoS_Scheduler_Shaper.md)| 03/17/20    | BRCM<br>LNKD  |  |   |Yes|[1296](https://github.com/Azure/sonic-swss/pull/1296) - Review<br>[991](https://github.com/Azure/sonic-swss/pull/991) - Merged<br>[535](https://github.com/Azure/SONiC/pull/535) - Old HLD PR|
-| EVPN/VXLAN      | 05/12/20    |  BRCM  |  |   |   |  |
-| Flow-based Services (incl. packet DSCP remark)      |     |  BRCM  |  |   |   |  |
-| FRR BGP NBI (Dell)      | 05/01/20    |  BRCM/Dell  |  |   |   |  |
-| FW utils extension: SSD upgrade       | Closed on 05/05/20    |  Mellanox  |  |   |   |  |
-| Gearbox      | 02/25/20    |  BRCM  |  |   |   |  |
-| IP Helper      |     |  BRCM  |  |   |   |  |
+| [EVPN/VXLAN](https://github.com/Azure/SONiC/blob/99375a92951eda1579d8610c3b08dca6648a15e2/doc/vxlan/EVPN/EVPN_VXLAN_HLD.md)| 05/12/20    |  BRCM|  |   |Yes |[437](https://github.com/Azure/SONiC/pull/437) - Open<br>[339](https://github.com/Azure/sonic-swss-common/pull/339) - Merged<br>[350](https://github.com/Azure/sonic-swss-common/pull/350) - Open<br>[1264](https://github.com/Azure/sonic-swss/pull/1264) - Open<br>[1266](https://github.com/Azure/sonic-swss/pull/1266) - Open<br>[1318](https://github.com/Azure/sonic-swss/pull/1318) - Open<br>[1267](https://github.com/Azure/sonic-swss/pull/1267) - Draft<br>[870](https://github.com/Azure/sonic-utilities/pull/870) - Open  |
+| Flow-based Services (incl. packet DSCP remark)      |     |  BRCM|  |   |   |  |
+| FRR BGP NBI (Dell)      | 05/01/20    |  BRCM<br>Dell  |  |   |Yes|[544](https://github.com/Azure/SONiC/pull/544) - Open|
+| FW utils extension: SSD upgrade       | Closed on 05/05/20|  MLNX|  |   |   |  |
+| [Gearbox](https://github.com/dan-arsenault/SONiC/blob/b523fcd51a2ba94b672d217f74ea0b84be330d88/doc/gearbox/gearbox_mgr_design.md)| 02/25/20    |  BRCM|  |   |Yes|[347](https://github.com/Azure/sonic-swss-common/pull/347) - In review <br>[931](https://github.com/Azure/sonic-utilities/pull/931) - Merged  |
+| IP Helper      |     |  BRCM|  |   | No|Moving to Backlog|
 | IPv6 Link Local and BGP Unnumbered      |     |  BRCM  |  |   |   |  || Dynamic port break      |     |  BRCM  |  |   |   |  |
 | Kernel programming performance enhancement      | 04/27/20    |  BRCM  |  |   |   |  |
 | Kubernetes (docker to be controlled by Kubernetes)       | Best Effort    |  MSFT  |  |   |   |  |
