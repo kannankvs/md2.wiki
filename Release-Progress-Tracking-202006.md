@@ -1,7 +1,7 @@
 We track the progress of 202006 release in detail here. 
 
 | Feature  | HLD<br/>Review<br/>Date | Owner| Code<br>Review<br> Owner| Code<br>Review<br>Date | 202006  Release | PR Link &<br> Status of PR                                                     |
-| ------------------------------------------------------- | --------------------- | -----------|-----------| ------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| ----------------------------------- | --------------------- | -----------|-----------| ------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | [AAA improvement ](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) | 04/07/20     | Dell   |  |   |  Yes |PR not available till 06/30|
 | ACL-based rate limiting, Mirroring, L2  |      | BRCM|  |   | No  |Moving to Backlog|
 | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/pull/383/files#diff-93861062eace24add663831081adefc8)| Done     | BRCM   | MSFT<br>MLNX|   |Yes| [3838](https://github.com/Azure/sonic-buildimage/pull/3838) - change requested;<br>[5197](https://github.com/FRRouting/frr/pull/5197) - FRR merge|
@@ -40,7 +40,7 @@ We track the progress of 202006 release in detail here.
 | [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c)       | Ready for review    |  MLNX  |  |   |   |  |
 | Pytest 100% moved from ansible to Pytest|     |  MSFT<br>MLNX  |  |   |   |  |
 | [RADIUS AAA](https://github.com/Azure/SONiC/blob/3edad287edc79ea7e227648cba566a6ce347bf49/doc/aaa/radius_authentication.md)| 10/29/19    |BRCM|  |   |Yes|[4220](https://github.com/Azure/sonic-buildimage/pull/4220) - Open <br>[830](https://github.com/Azure/sonic-utilities/pull/830) - Open|
-| SPytest| 05/26/20|  BRCM  |MSFT|   |Yes|[1533](https://github.com/Azure/sonic-mgmt/pull/1533) - Merged  |
+| SPytest| 05/26/20    |  BRCM  |MSFT|   |Yes|[1533](https://github.com/Azure/sonic-mgmt/pull/1533) - Merged  |
 | Static Anycast Gateway| 04/21/20    |  BRCM  |  |   | No |Moving to Backlog|
 | System health and system LED|  Ready in 2 weeks 5/26   |  MLNX|  |   |   | |
 | Thermal control|     |  MLNX|  |   |   | |
