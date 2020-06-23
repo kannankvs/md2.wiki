@@ -43,4 +43,4 @@ We track the progress of 202006 release in detail here.
 | SPytest| 05/26/20    |  BRCM  |MSFT|   |Yes|[1533](https://github.com/Azure/sonic-mgmt/pull/1533) - Merged  |
 | Static Anycast Gateway| 04/21/20    |  BRCM  |  |   | No |Moving to Backlog|
 | System health and system LED|  Ready in 2 weeks 5/26   |  MLNX|  |   |   | |
-| Thermal control|     |  MLNX|Dell|   |   | |
+| Thermal control|     |  MLNX|Dell|   | Yes|[73](https://github.com/Azure/sonic-platform-common/pull/73) - Merged<br>[777](https://github.com/Azure/sonic-utilities/pull/777) - Merged<br>[49](https://github.com/Azure/sonic-platform-daemons/pull/49)- Merged<br>[3949](https://github.com/Azure/sonic-buildimage/pull/3949)- Merged<br>[832](https://github.com/Azure/sonic-utilities/pull/832)- Merged |
