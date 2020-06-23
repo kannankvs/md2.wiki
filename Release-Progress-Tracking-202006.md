@@ -4,42 +4,42 @@ We track the progress of 202006 release in detail here.
 | ------------------------------------------------------- | --------------------- | -----------|-----------| ------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | [AAA improvement ](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) | 04/07/20     | Dell   |  |   |  Yes |PR not available till 06/30|
 | ACL-based rate limiting, Mirroring, L2  |      | BRCM|  |   | No  |Moving to Backlog|
-| [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/pull/383/files#diff-93861062eace24add663831081adefc8)                        | Done     | Broadcom   | Mellanox                 |   |   | [3385](https://github.com/Azure/sonic-buildimage/pull/3385)  - Closed<br>[3838](https://github.com/Azure/sonic-buildimage/pull/3838) - Changes Required |
-| Build Improvements                                      |  10/29/19     | Broadcom   | Dell                     |  | | [3292](https://github.com/Azure/sonic-buildimage/pull/3292)  -   Closed. New PR number is unknown |
+| [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/pull/383/files#diff-93861062eace24add663831081adefc8)| Done     | BRCM   | MSFT<br>MLNX|   |Yes| [3838](https://github.com/Azure/sonic-buildimage/pull/3838) - change requested;<br>[5197](https://github.com/FRRouting/frr/pull/5197) - FRR merge|
+| Build Improvements |  10/29/19| BRCM| Dell| |Yes | [3292](https://github.com/Azure/sonic-buildimage/pull/3292)  -   Closed. New PR number is unknown<br>[4117](https://github.com/Azure/sonic-buildimage/pull/4117) - Merged<br>[4425](https://github.com/Azure/sonic-buildimage/pull/4425) - Merged |
 | Bulk API for route   |      | Microsoft   |  |   |   |  |
-| Config Replace  | 04/07/20     | Broadcom   |  |   |   |  |
+| Config Replace  | 04/07/20     | BRCM   |  |   |   |  |
 | Consistent ECMP support  | 04/28/20     | Microsoft   |  |   |   |  |
 | Container warm restart (BGP/TeamD/SWSS/SyncD)    |      | Microsoft   |  |   |   |  |
 | [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7)  | 04/14/20     | Dell   |  |   |   |  |
-| Debian 10 upgrade, base image,driver     |      | MSFT/MLNX/BRCM   |  |   |   |  |
+| Debian 10 upgrade, base image,driver     |      | MSFT<br>MLNX<br>BRCM   |  |   |   |  |
 | Dynamic headroom calculation      |   Ready for review   |    |  |   |   |  |
 | Dynamic port break      |     |  LinkedIn  |  |   |   |  |
-| Egress shaping (port, queue)      | 03/17/20    | Broadcom LinkedIn  |  |   |   |  |
-| EVPN/VXLAN      | 05/12/20    |  Broadcom  |  |   |   |  |
-| Flow-based Services (incl. packet DSCP remark)      |     |  Broadcom  |  |   |   |  |
-| FRR BGP NBI (Dell)      | 05/01/20    |  Broadcom/Dell  |  |   |   |  |
+| Egress shaping (port, queue)      | 03/17/20    | BRCM LinkedIn  |  |   |   |  |
+| EVPN/VXLAN      | 05/12/20    |  BRCM  |  |   |   |  |
+| Flow-based Services (incl. packet DSCP remark)      |     |  BRCM  |  |   |   |  |
+| FRR BGP NBI (Dell)      | 05/01/20    |  BRCM/Dell  |  |   |   |  |
 | FW utils extension: SSD upgrade       | Closed on 05/05/20    |  Mellanox  |  |   |   |  |
-| Gearbox      | 02/25/20    |  Broadcom  |  |   |   |  |
-| IP Helper      |     |  Broadcom  |  |   |   |  |
-| IPv6 Link Local and BGP Unnumbered      |     |  Broadcom  |  |   |   |  || Dynamic port break      |     |  Broadcom  |  |   |   |  |
-| Kernel programming performance enhancement      | 04/27/20    |  Broadcom  |  |   |   |  |
+| Gearbox      | 02/25/20    |  BRCM  |  |   |   |  |
+| IP Helper      |     |  BRCM  |  |   |   |  |
+| IPv6 Link Local and BGP Unnumbered      |     |  BRCM  |  |   |   |  || Dynamic port break      |     |  BRCM  |  |   |   |  |
+| Kernel programming performance enhancement      | 04/27/20    |  BRCM  |  |   |   |  |
 | Kubernetes (docker to be controlled by Kubernetes)       | Best Effort    |  Microsoft  |  |   |   |  |
 | L2 Dot1Q tunneling support       |     |  Microsoft  |  |   |   |  |
-| Management Framework (Phase 2)      | 04/14/20    |  Broadcom  |  |   |   |  |
-| Management Framework RBAC (Dell)      | 04/21/20    |  Broadcom/Dell  |  |   |   |  |
-| MC-LAG (L2)      | 05/05/20    |  Broadcom  |  |   |   |  |
+| Management Framework (Phase 2)      | 04/14/20    |  BRCM  |  |   |   |  |
+| Management Framework RBAC (Dell)      | 04/21/20    |  BRCM/Dell  |  |   |   |  |
+| MC-LAG (L2)      | 05/05/20    |  BRCM  |  |   |   |  |
 | Multi-ASIC 202006       |     |  Microsoft  |  |   |   |  |
 | Multi-DB enhancement-Part 2     |     |  Alibaba  |  |   |   |  |
 | ONIE FW tools     |     |  Mellanox  |  |   |   |  |
-| PDDF advance to SONiC Platform 2.0, BMC      | 04/07/20    |  Broadcom  |  |   |   |  |
-| PDK - Platform Development Environment      | Merged    |  Broadcom  |  |   |   |  |
-| PDK - Platform Driver Development Framework      | Merged    |  Broadcom  |  |   |   |  |
+| PDDF advance to SONiC Platform 2.0, BMC      | 04/07/20    |  BRCM  |  |   |   |  |
+| PDK - Platform Development Environment      | Merged    |  BRCM  |  |   |   |  |
+| PDK - Platform Driver Development Framework      | Merged    |  BRCM  |  |   |   |  |
 | Platform APIs move to new APIs * - Continuation      |     |    |  |   |   |  |
-| Port Mirroring      | 03/24/20    |  Broadcom  |  |   |   |  |
+| Port Mirroring      | 03/24/20    |  BRCM  |  |   |   |  |
 | [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c)       | Ready for review    |  Mellanox  |  |   |   |  |
 | Pytest 100% moved from ansible to Pytest       |     |  MSFT/MLNX  |  |   |   |  |
-| RADIUS AAA      | 10/29/19    |  Broadcom  |  |   |   |  |
-| SPytest      | 05/26/20    |  Broadcom  |  |   |   |  |
-| Static Anycast Gateway      | 04/21/20    |  Broadcom  |  |   |   |  |
+| RADIUS AAA      | 10/29/19    |  BRCM  |  |   |   |  |
+| SPytest      | 05/26/20    |  BRCM  |  |   |   |  |
+| Static Anycast Gateway      | 04/21/20    |  BRCM  |  |   |   |  |
 | System health and system LED      |  Ready in 2 weeks 5/26   |  Mellanox  |  |   |   |  |
 | Thermal control        |     |  Mellanox  |  |   |   |  |
