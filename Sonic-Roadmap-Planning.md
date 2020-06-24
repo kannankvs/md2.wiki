@@ -97,7 +97,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |             | Config Replace                                            |
 |            |              |             | Consistent ECMP support |
 |            |              | | Container warm restart (BGP/TeamD/SWSS/SyncD) |
-|            |              |             | [CoPP Config/Management](https://github.com/Azure/SONiC/pull/606) |
+|            |              |             | [CoPP Config/Management](https://github.com/Azure/SONiC/blob/262e2581c3360e971c370e347c608d081d7e1c49/doc/copp/CoPP%20Config%20and%20Management.md) |
 |            |              |             | [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) |
 |            |              |           | Debian 10 upgrade, base image,driver |
 |            |              |             | Dynamic headroom calculation               |
@@ -118,7 +118,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |             | Management Framework (Phase 2) |
 |            |              |             | Management Framework RBAC (Dell) |
 |            |              |             | MC-LAG (L2) |
-|            |              |             | [Media Enhancements (Media Information & Settings)](https://github.com/Azure/SONiC/pull/587) |
+|            |              |             | [Media Enhancements (Media Information & Settings)](https://github.com/Azure/SONiC/blob/a6e9636552149829e39a82705d1ad2b48a17b3f0/doc/media-info-enhancements/media-info.md) |
 |            |              |             | Multi-ASIC 202006 |
 |            |              |             | Multi-DB enhancement-Part 2 |
 |            |              |             | ONIE FW tools - ssd|
