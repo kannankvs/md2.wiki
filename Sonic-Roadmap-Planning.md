@@ -95,24 +95,24 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |              |              |             | [CoPP Config/Management](https://github.com/Azure/SONiC/blob/262e2581c3360e971c370e347c608d081d7e1c49/doc/copp/CoPP%20Config%20and%20Management.md) |
 |              |              |             | [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) |
 |              |              |           | Debian 10 upgrade, base image,driver |
-|              |              |             | Dynamic headroom calculation               |
-|              |              |             | Dynamic port break |
-|              |              |             | Egress shaping (port, queue)                             |
-|              |              |             | FW utils extension: SSD upgrade |
-|              |              |             | Gearbox |
+|              |              |             | [Dynamic headroom calculation](https://github.com/Azure/SONiC/blob/415f19931bccd900ac528b100aafffa6000e82e9/doc/qos/dynamically-headroom-calculation.md)               |
+|              |              |             | [Dynamic port break](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md) |
+|              |              |             | [Egress shaping (port, queue)](https://github.com/Azure/SONiC/blob/41e55d2762e9267454a4910b42a1eb7ad07acda8/doc/qos/scheduler/SONiC_QoS_Scheduler_Shaper.md)                             |
+|              |              |             | [FW utils extension: SSD upgrade](https://github.com/Azure/SONiC/blob/master/doc/fwutil/fwutil.md) |
+|              |              |             | [Gearbox](https://github.com/Azure/SONiC/blob/master/doc/gearbox/gearbox_mgr_design.md) |
 |              |              |             | Getting docker ready for Debian 10 |
-|              |              |             | Management Framework (Phase 2) |
-|              |              |             | PDDF advance to SONiC Platform 2.0, BMC |
-|              |              |             | PDK - Platform Development Environment |
-|              |              |             | PDK - Platform Driver Development Framework |
+|              |              |             | [Management Framework (Phase 2)](https://github.com/Azure/SONiC/blob/34cac1aabdc865fc41cbe064a2ab2442645524b1/doc/mgmt/Management%20Framework.md) |
+|              |              |             | [PDDF advance to SONiC Platform 2.0, BMC](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md) |
+|              |              |             | [PDK - Platform Development Environment](https://github.com/Azure/SONiC/blob/master/doc/platform/pde.md) |
+|              |              |             | [PDK - Platform Driver Development Framework](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md) |
 |              |              |             | Platform APIs move to new APIs * - Continuation |
-|              |              |             | Port Mirroring |
+|              |              |             | [Port Mirroring](https://github.com/Azure/SONiC/blob/e8c86d1b3a03d6320727ff148966081869461e4a/doc/SONiC_Port_Mirroring_HLD.md) |
 |              |              |             | Porting mVRF support to Debian 10  |
 |              |              |             | [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c) |
 |              |              |             | Pytest 100% moved from ansible to Pytest |
 |              |              |             | SPytest |
-|              |              |             | System health and system LED |
-|              |              |             | Thermal control |
+|              |              |             | [System health and system LED](https://github.com/Azure/SONiC/blob/fd9abf13f8aa2a2c2ca241bc9e3a7dde369cae3f/doc/system_health_monitoring/system-health-HLD.md) |
+|              |              |             | [Thermal control](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md) |
 | SONiC.202012 | 12/30/2020   | SAI1.6.3  | Progress Tracking |
 |              |              |             | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA%20Improvements/AAA%20Improvements.md) |
 |              |              |             | ACL-based rate limiting, Mirroring, L2 |
