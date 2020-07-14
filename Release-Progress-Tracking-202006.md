@@ -26,3 +26,10 @@ We track the progress of 202006 release in detail here.
 | SPytest| 05/26/20    |  BRCM  |MSFT|   | Yes |[1533](https://github.com/Azure/sonic-mgmt/pull/1533) - Merged  |
 | [System health and system LED](https://github.com/Azure/SONiC/blob/fd9abf13f8aa2a2c2ca241bc9e3a7dde369cae3f/doc/system_health_monitoring/system-health-HLD.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/624) - MergePending|  6/2   |  MLNX|  |   | Not all are merged. will be cherry picked once merged  | [4835](https://github.com/Azure/sonic-buildimage/pull/4835)-ReviewPending<br>[4829](https://github.com/Azure/sonic-buildimage/pull/4829)-ReviewPending |
 | [Thermal control](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md)|     |  MLNX|Dell|   | Yes |[73](https://github.com/Azure/sonic-platform-common/pull/73) - Merged<br>[777](https://github.com/Azure/sonic-utilities/pull/777) - Merged<br>[49](https://github.com/Azure/sonic-platform-daemons/pull/49)- Merged<br>[3949](https://github.com/Azure/sonic-buildimage/pull/3949)- Merged<br>[832](https://github.com/Azure/sonic-utilities/pull/832)- Merged |
+
+# 202006 Features Moved Out to 202012
+
+
+| Feature  | HLD<br/>Review<br/>Date | Owner| Code<br>Review<br> Owner| Code<br>Review<br>Date | 202006  MovedOut| Code PR Status                                                     |
+| ----------------------------------- | --------------------- | -----------|-----------| ------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)| Done     | BRCM   | MSFT<br>MLNX|  | No update after last Dec | [3838](https://github.com/Azure/sonic-buildimage/pull/3838) - change requested<br> PR3838 might be replaced by another PR;<br>[5197](https://github.com/FRRouting/frr/pull/5197) - Merged|
