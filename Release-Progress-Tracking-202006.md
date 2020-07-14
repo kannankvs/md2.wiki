@@ -1,6 +1,6 @@
 # 202006 Features Tracking
 
-Note : Features that are moved out of 202006 release are given separate [table](202006-Features-Moved-Out-to-202012) at the bottom.
+Note : Features that are moved out of 202006 release are given separate [table](#202006-Features-Moved-Out-to-202012) at the bottom.
 
 | Feature  | HLD<br/>Review<br/>Date | Owner| Code<br>Review<br> Owner| Code<br>Review<br>Date | 202006  Release | CLI,Config DB |Code PR Status                                                     |
 | ----------------------------------- | --------------------- | -----------|-----------| ------------------------ | ------------------------------------------------------------ | ------------|------------------------------------------------ |
