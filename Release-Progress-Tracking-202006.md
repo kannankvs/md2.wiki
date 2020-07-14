@@ -1,6 +1,8 @@
-We track the progress of 202006 release in detail here. 
+# 202006 Features Tracking
 
-| Feature  | HLD<br/>Review<br/>Date | Owner| Code<br>Review<br> Owner| Code<br>Review<br>Date | 202006  Release | CLI and Config DB |Code PR Status                                                     |
+Note : Features that are moved out of 202006 release are given separate [table](202006-Features-Moved-Out-to-202012) at the bottom.
+
+| Feature  | HLD<br/>Review<br/>Date | Owner| Code<br>Review<br> Owner| Code<br>Review<br>Date | 202006  Release | CLI,Config DB |Code PR Status                                                     |
 | ----------------------------------- | --------------------- | -----------|-----------| ------------------------ | ------------------------------------------------------------ | ------------|------------------------------------------------ |
 | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)| Done     | BRCM   | MSFT<br>MLNX|  | New PR no for replacing 3838 ? | | [3838](https://github.com/Azure/sonic-buildimage/pull/3838) - change requested;<br>[5197](https://github.com/FRRouting/frr/pull/5197) - Merged|
 | Build Improvements<br> TBD: HLD link |  10/29/19| BRCM| Dell| |Yes | | [3292](https://github.com/Azure/sonic-buildimage/pull/3292)  -   Closed.<br>[4117](https://github.com/Azure/sonic-buildimage/pull/4117) - Merged<br>[4425](https://github.com/Azure/sonic-buildimage/pull/4425) - Merged |
