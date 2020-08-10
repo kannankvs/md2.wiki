@@ -126,7 +126,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |             | [EVPN/VXLAN](https://github.com/Azure/SONiC/blob/7fbda34ee3315960c164a0c202f39c2ec515cfc3/doc/vxlan/EVPN/EVPN_VXLAN_HLD.md) |
 |            |              |             | Flow-based Services (incl. packet DSCP remark) |
 |            |              |             | [FRR BGP NBI](https://github.com/Azure/SONiC/blob/48e9012c548528b6528745bda9d75b4164e785eb/doc/mgmt/SONiC_Design_Doc_Unified_FRR_Mgmt_Interface.md) |
-|            |              |             | Gearbox |
+|            |              |             | [Gearbox](https://github.com/Azure/SONiC/blob/master/doc/gearbox/gearbox_mgr_design.md) |
 |            |              |             | IP Helper |
 |            |              |             | [IPv6 Link Local and BGP Unnumbered](https://github.com/Azure/SONiC/blob/3d2e5e66e05bcce0a64f5ad077b96ae2006527fd/doc/ipv6/ipv6_link_local.md) |
 |            |              |             | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/blob/f39c72147209aab8fec5deebb965bf4c91a1f876/doc/platform/nlapi/netlink_api_kernel_programming.md) |
@@ -140,9 +140,9 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |             | [Multi-ASIC 202006](https://github.com/Azure/SONiC/blob/ebe4f4b695af5d2dbd23756d3cff03aef0a0c880/doc/multi_asic/SONiC_multi_asic_hld.md) |
 |            |              |             | Multi-DB enhancement-Part 2 |
 |            |              |             | ONIE FW tools |
-|            |              |             | PDDF advance to SONiC Platform 2.0, BMC |
-|            |              |             | PDK - Platform Development Environment |
-|            |              |             | PDK - Platform Driver Development Framework |
+|            |              |             | [PDDF advance to SONiC Platform 2.0, BMC](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md) |
+|            |              |             | [PDK - Platform Development Environment](https://github.com/Azure/SONiC/blob/master/doc/platform/pde.md) |
+|            |              |             | [PDK - Platform Driver Development Framework](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md) |
 |            |              |             | [RADIUS AAA](https://github.com/Azure/SONiC/blob/3edad287edc79ea7e227648cba566a6ce347bf49/doc/aaa/radius_authentication.md) |
 |            |              |             | SONiC app extension (w/o orchagent)|
 |            |              |             | SONiC new polling counters for counters which has extend CPU req.|
