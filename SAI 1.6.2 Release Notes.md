@@ -92,7 +92,7 @@ SAI_ACL_TABLE_ATTR_FIELD_TAM_INT_TYPE
 SAI system ports attributes are been defined, and showcased below, 
 
 ```
-#####Create system port
+Create system port
 
 typedef sai_status_t (*sai_create_system_port_fn)(
         _Out_ sai_object_id_t *system_port_id,
@@ -100,25 +100,25 @@ typedef sai_status_t (*sai_create_system_port_fn)(
         _In_ uint32_t attr_count,
         _In_ const sai_attribute_t *attr_list);
 
-##### Remove system port
+Remove system port
 
 typedef sai_status_t (*sai_remove_system_port_fn)(
         _In_ sai_object_id_t system_port_id);
 
-##### Set system port attribute value.
+Set system port attribute value.
 
 typedef sai_status_t (*sai_set_system_port_attribute_fn)(
         _In_ sai_object_id_t system_port_id,
         _In_ const sai_attribute_t *attr);
 
-##### Get system port attribute value.
+Get system port attribute value.
 
 typedef sai_status_t (*sai_get_system_port_attribute_fn)(
         _In_ sai_object_id_t system_port_id,
         _In_ uint32_t attr_count,
         _Inout_ sai_attribute_t *attr_list);
 
-##### Port methods table retrieved with sai_api_query()
+Port methods table retrieved with sai_api_query()
 
 typedef struct _sai_system_port_api_t
 {
@@ -141,7 +141,7 @@ FDB entries modifications for<br>
 
 ```
 
-#####  	Bulk create FDB entry
+Bulk create FDB entry
  
 typedef sai_status_t (*sai_bulk_create_fdb_entry_fn)(
         _In_ uint32_t object_count,
@@ -152,7 +152,7 @@ typedef sai_status_t (*sai_bulk_create_fdb_entry_fn)(
         _Out_ sai_status_t *object_statuses);
 
 
-#####	 Bulk remove FDB entry
+Bulk remove FDB entry
  
 typedef sai_status_t (*sai_bulk_remove_fdb_entry_fn)(
         _In_ uint32_t object_count,
@@ -161,7 +161,7 @@ typedef sai_status_t (*sai_bulk_remove_fdb_entry_fn)(
         _Out_ sai_status_t *object_statuses);
 
 
-##### 	 Bulk set attribute on FDB entry
+Bulk set attribute on FDB entry
  
 typedef sai_status_t (*sai_bulk_set_fdb_entry_attribute_fn)(
         _In_ uint32_t object_count,
@@ -171,7 +171,7 @@ typedef sai_status_t (*sai_bulk_set_fdb_entry_attribute_fn)(
         _Out_ sai_status_t *object_statuses);
 
 
-#####	Bulk get attribute on FDB entry
+Bulk get attribute on FDB entry
 
 typedef sai_status_t (*sai_bulk_get_fdb_entry_attribute_fn)(
         _In_ uint32_t object_count,
