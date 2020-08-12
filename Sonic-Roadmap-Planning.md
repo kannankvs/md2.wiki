@@ -200,7 +200,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 | 				|			    |  |
 | 			 |				|			    | **Management** |
 |  			 |				|			    | Management Framework<br/>enhancements |
-| 			 | 				|			    | - RBAC |
 |  			 | 				|			    | - Infra optimizations |
 |  			 | 		  		|			    | -Extended feature support<br> (IS-CLI, REST, gNMI) |
 |  			 |			    |			    | SNMP Traps |
