@@ -166,33 +166,23 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 | 			    |   			  | VRF support: BFD                                             |
 |            |              |               | VRF support: SSH                                             |
 |            |              |               | IPv4 Unnumbered interfaces                                   |
-|            |              |               | IPv6 Link Local                                              |
-|            |              |               | BGP Unnumbered (RFC 5549)                                    |
 |            |              |               | VRRP (incl. IPv6, active-active)                             |
 |            |              |               | OSPFv2                                                       |
-|            |              |               | EVPN/VXLAN                                                   |
-|            |              |               | -  L2 VPN                                                    |
-|            |              |               | -  L3 Overlay |
 | 			 | 				| 	         	| DHCP Relay enhancements |
-| 			 | 			    | 	  	 	    | IP Helper |
 | 			 | 			    | 	            |  |
 | 			 | 			    | 	  		    | **Switching** |
 | 			 | 				| 			    | NAT - rework  SAI next-hop tracking|
-| 			 | 				| 			    | MC-LAG (L2) |
 | 			 | 				|			    | Static LAG |
 | 			 | 				|			    | LAG scaling (netlink) |
 | 			 | 				| 			    | RPVST+ |
 | 			 |				|			    | PVST IS-CLI |
 | 			 | 				|		        | IGMP Snooping |
-| 			 |				|			    | Port Mirroring |
 | 			 | 				|			    | Storm Control (BUM) |
 |  			 |				|			    |UDLD |
 | 			 | 				|		 	    | [STP/PVST](https://github.com/Azure/SONiC/pull/386) |
 | 			 | 				|			    |  |
 | 			 | 				|			    | **QoS** |
 | 			 | 				|	     		| ACL-based packet remark (DSCP) |
-| 			 | 				|		        | ACL-based rate limiting, Mirroring |
-| 			 | 				|			    | Egress shaping (port, queue) |
 |  			 | 				|			    |  |
 | 			 |				|			    | Instrumentation and Telemetry |
 |  			 | 				|			    | Packet timestamping |
@@ -200,7 +190,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |  			 | 				|			    | Watermark snapshots |
 | 			 |				|			    |  |
 |  			 |				|			    | **Port Mgmt** |
-| 			 | 				|		        | Dynamic Port Breakout<br/>(Sub-WG effort) |
 |  			 | 				|			    | External PHY/<br/>Gearbox manager |
 |  			 | 				|			    |  |
 |  			 |				|			    | **Servicability** |
@@ -210,7 +199,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |  			 |				|			    | Memory tracking |
 | 			 | 				|			    |  |
 | 			 |				|			    | **Management** |
-|  			 |				|			    | RADIUS AAA |
 |  			 |				|			    | Management Framework<br/>enhancements |
 | 			 | 				|			    | - RBAC |
 |  			 | 				|			    | - Infra optimizations |
@@ -225,7 +213,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 | 				|			    | LinuxPTP |
 |  			 |				|			    |  |
 | 			 |				|			    | **Platform** |
-|  			 | 				|			    | PDDF advance to SONiC<br/>Platform 2.0, BMC |
 |  			 |				|			    | PDE enhancements<br/>(Platform 2.0, more tests) |
 |  			 |				| 		        |  |
 | 			 |				|			    | **Infrastructure** |
