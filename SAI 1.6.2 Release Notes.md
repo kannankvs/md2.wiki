@@ -3,17 +3,17 @@
 
 The Switch Abstraction Interface defines the APIs to provide a vendor-independent way of controlling forwarding elements, such as a switching ASIC, an NPU or a software switch in a uniform manner.
 
-This document describes the SAI changes done for new features, enhancements on existing features/sub-features and various bug fixes.
+This section describes the SAI changes done for new features, and various bug fixes mentioned below.
 
 List of new features is as follows.
 1) saimacsec API
 2) saisystem port API
 
-# 1. New Features And Enhancements  
+# 1. New Features  
 
 ### saimacsec.h
 
-MACsec flow list attribute added in MACsec object. Please find below the list of actions defined in the saimacsec file.
+The switching hardware consists of network interfaces connected to a forwarding element, such as a switching ASIC.  Some switching hardware also include Phy ASIC(s) that interconnect network interfaces and forwarding element interfaces.  Each Phy ASIC supports one or more network interfaces.  SAI is used for each such Phy ASIC.  A sai_switch object is used to interface to either a forwarding element or a Phy. This SAI MACsec API provides a software interface for 802.1ae MACSec Entities (SecY) associated with some or all ports of a sai_switch object.
 
 ```
     sai_create_macsec_fn                create_macsec;
@@ -94,6 +94,25 @@ typedef struct _sai_system_port_api_t
 } sai_system_port_api_t;
 
 ```
+# 1. Feature Enhancements
+
+This section describes the SAI changes done for new features, enhancements on existing features/sub-features and various bug fixes mentioned below.
+
+1.  saiacl
+2.  saifdb
+3.  saihash
+4.  sailag
+5.  saimpls
+6.  saineighbor
+7.  sainexthop
+8.  sainexthopgroup
+9.  saiport
+10. saiqosmap
+11. saiqueue
+12. saiswitch
+13. saitunnel
+14. saitypes
+
 
 ### sah.h		
 
