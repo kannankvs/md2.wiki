@@ -138,6 +138,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [Media Enhancements (Media Information & Settings)](https://github.com/Azure/SONiC/blob/a6e9636552149829e39a82705d1ad2b48a17b3f0/doc/media-info-enhancements/media-info.md) |
 |            |              |               | Merge common lib for C++ and python (SWSS common lib)  |
 |            |              |               | Move from Python2->python3 |
+|            |              |               | [Multi-ASIC 202006](https://github.com/Azure/SONiC/blob/ebe4f4b695af5d2dbd23756d3cff03aef0a0c880/doc/multi_asic/SONiC_multi_asic_hld.md) |
 |            |              |               | Multi-DB enhancement-Part 2 |
 |            |              |               | ONIE FW tools |
 |            |              |               | [PDDF advance to SONiC Platform 2.0, BMC](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md) |
@@ -157,10 +158,8 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | Backlog    |              |               |                          |
 |            |              |               | CLI framework|
 |            |              |               | L3 MLAG (Taken)          |
-|            |              |               | EVPN                     |
 |            |              |               | RDMA CLI enhancement     |
 |            |              |               | Virtual path for streaming telemetry (pushed off) |
-|            |              |               | Management VRF (pushed off)|
 | 			 | 				|		    	| Port and Vlan configuration and validation (TBD) |
 | 			 | 				| 		  	    |  |
 |            |              |               | **Routing** |
@@ -213,7 +212,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 | 				|			    | LinuxPTP |
 |  			 |				|			    |  |
 | 			 |				|			    | **Platform** |
-|            |              |               | [Multi-ASIC 202006](https://github.com/Azure/SONiC/blob/ebe4f4b695af5d2dbd23756d3cff03aef0a0c880/doc/multi_asic/SONiC_multi_asic_hld.md) |
 |  			 |				|			    | PDE enhancements<br/>(Platform 2.0, more tests) |
 |  			 |				| 		        |  |
 | 			 |				|			    | **Infrastructure** |
