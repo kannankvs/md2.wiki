@@ -94,7 +94,7 @@ typedef struct _sai_system_port_api_t
 } sai_system_port_api_t;
 
 ```
-# 1. Feature Enhancements
+# 2. Feature Enhancements
 
 This section describes the SAI changes done for new features, enhancements on existing features/sub-features and various bug fixes mentioned below.
 
