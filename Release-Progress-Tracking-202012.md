@@ -3,7 +3,7 @@
 | Feature  | HLD<br/>Review<br/>Date | Owner| Code<br>Review<br> Owner| Code<br>Review<br>Date | Code PR Status                                                     |
 | ----------------------------------- | --------------------- | -----------|-----------| ------------------------ | ------------------------------------------------------------ | 
 | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA%20Improvements/AAA%20Improvements.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/583)-ReviewPending  | 04/07/20     | Dell   | BRCM | Need ETA |  |
-| ACL-based rate limiting, Mirroring, L2  | End of Aug | BRCM| Dell/<br>MSFT/<br>MLNX | Need ETA  |  |
+| ACL enhancements: Policing, DHCP/PCP remark, L2  | End of Aug | BRCM| Dell/<br>MSFT/<br>MLNX | Need ETA  |  |
 | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)| Done     | BRCM   | MSFT/<br>MLNX|  | New PR for replacing 3838 ? | [3838](https://github.com/Azure/sonic-buildimage/pull/3838) - change requested;<br>[5197](https://github.com/FRRouting/frr/pull/5197) - Merged|
 | Config Replace  | Best effort | BRCM|  |   |  |
 | Consistent ECMP support (fine grain ECMP)  | 04/28/20     | MSFT| MLNX/<br>Alibaba/<br>Intel | Need ETA | [1315](https://github.com/Azure/sonic-swss/pull/1315) - ReviewPending<br>[623](https://github.com/Azure/SONiC/pull/623) - MergePending<br>[1788](https://github.com/Azure/sonic-mgmt/pull/1788)- ReviewRequested <br>[4985](https://github.com/Azure/sonic-buildimage/pull/4985) - ReviewPending<br>[374](https://github.com/Azure/sonic-swss-common/pull/374) - ReviewPending<br>[659](https://github.com/Azure/SONiC/pull/659) - MergePending  |
