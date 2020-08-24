@@ -5,7 +5,6 @@
 | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA%20Improvements/AAA%20Improvements.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/583)-ReviewPending  | 04/07/20     | Dell   | BRCM | Need ETA |  |
 | ACL enhancements: Policing, DHCP/PCP remark, L2  | End of Aug | BRCM| Dell/<br>MSFT/<br>MLNX | Need ETA  |  |
 | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)| Done     | BRCM   | MSFT/<br>MLNX|  | New PR for replacing 3838 ? | [3838](https://github.com/Azure/sonic-buildimage/pull/3838) - change requested;<br>[5197](https://github.com/FRRouting/frr/pull/5197) - Merged|
-| Config Replace  | Best effort | BRCM|  |   |  |
 | Consistent ECMP support (fine grain ECMP)  | 04/28/20     | MSFT| MLNX/<br>Alibaba/<br>Intel | Need ETA | [1315](https://github.com/Azure/sonic-swss/pull/1315) - ReviewPending<br>[623](https://github.com/Azure/SONiC/pull/623) - MergePending<br>[1788](https://github.com/Azure/sonic-mgmt/pull/1788)- ReviewRequested <br>[4985](https://github.com/Azure/sonic-buildimage/pull/4985) - ReviewPending<br>[374](https://github.com/Azure/sonic-swss-common/pull/374) - ReviewPending<br>[659](https://github.com/Azure/SONiC/pull/659) - MergePending  |
 | Container warm restart (BGP/TeamD/SWSS/SyncD) | August-end | MSFT| Alibaba<br>/MSFT | September | Need PR  |
 | [CoPP Config/Management](https://github.com/Azure/SONiC/blob/fdc7cff16b7f42f1a1b01dd506279e3e9f9269cb/doc/copp/CoPP%20Config%20and%20Management.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/606) - MergePending |  | MSFT<br>Dell|  |   | [358](https://github.com/Azure/sonic-swss-common/pull/358)-Merged<br>[1333](https://github.com/Azure/sonic-swss/pull/1333)-ReviewPending<br>[4861](https://github.com/Azure/sonic-buildimage/pull/4861)-ChangeRequired|
@@ -20,7 +19,6 @@
 | Extend FW debug info in sysdump | Best Effort    | MLNX  |  |   |  |
 | [FRR BGP NBI](https://github.com/Azure/SONiC/blob/48e9012c548528b6528745bda9d75b4164e785eb/doc/mgmt/SONiC_Design_Doc_Unified_FRR_Mgmt_Interface.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/544) - ChangeRequested| 05/01/20    |  Dell/<br>BRCM  | MLNX/<br>MSFT |Need ETA | |
 | [Gearbox](https://github.com/Azure/SONiC/blob/master/doc/gearbox/gearbox_mgr_design.md)| 02/25/20    |  BRCM|  |  | [347](https://github.com/Azure/sonic-swss-common/pull/347) - Merged <br>[931](https://github.com/Azure/sonic-utilities/pull/931) - Merged<br>[1321](https://github.com/Azure/sonic-swss/pull/1321) - Merged<br>[624](https://github.com/Azure/sonic-sairedis/pull/624) - Merged<br>[4851](https://github.com/Azure/sonic-buildimage/pull/4851)-MergePending |
-| IP Helper| Best effort | BRCM |  |  |  |
 | [IPv6 Link Local and BGP Unnumbered](https://github.com/Azure/SONiC/blob/3d2e5e66e05bcce0a64f5ad077b96ae2006527fd/doc/ipv6/ipv6_link_local.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/625) |  6/2/2020   |  BRCM|MSFT<br>/Dell<br>/MLNX<br>/Aviz/<br>Alibaba| | |
 | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/blob/f39c72147209aab8fec5deebb965bf4c91a1f876/doc/platform/nlapi/netlink_api_kernel_programming.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/493) - ReviewPending| 4/27/2020(Need to Revisit)   |  BRCM| Aviz | Need ETA  |  |
 | Kubernetes (docker to be controlled by Kubernetes)  | August-end |  MSFT| BRCM<br>/Aviz | September | Need PR |
@@ -42,7 +40,6 @@
 | SONiC new polling counters for which has extend CPU req| Need a doc to explain   |  MLNX | Intel | ETA : Aug  |  |
 | SONiC shared headroom - enhanced configuration | ETA 9/15 |  MLNX | MSFT  | Need ETA  |  |
 | SONiC app extension(w/o orchagent) |   ETA : 8/30  | MLNX | BRCM |  ETA : Oct |  |
-| Static Anycast Gateway| 04/21/20    |  BRCM  |  |   |  |
 | Support hardware reboot/reload reason (Streaming Telemetry) | August-end | MSFT | LNKD/<br>Intel  | October  | Need PR |
 | Telemetry support for Multi-ASIC | Week of 8/10 to get ETA | MSFT  | LNKD/<br>Intel | | Need PR  | 
 | VoQ Chassis support in SONiC |  Aug   | Nokia |  |   |  |
