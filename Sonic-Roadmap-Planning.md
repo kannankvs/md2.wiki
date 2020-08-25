@@ -103,7 +103,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c) |
 |            |              |               | Pytest 100% moved from ansible to Pytest |
 |            |              |               | SPytest |
-|            |              |               | [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |
 |            |              |               | [Thermal control](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md) |
 |SONiC.202012| 12/31/2020   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202012) |
 |            |              |               | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA20Improvements/AAA%20Improvements.md) |
@@ -147,6 +146,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | SONiC new polling counters for counters which has extend CPU req.|
 |            |              |               | SONiC shared headroom - enhanced configuration |
 |            |              |               | Support hardware reboot/reload reason (Streaming Telemetry)|
+|            |              |               | [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |
 |            |              |               | Telemetry support for Multi-ASIC |
 |            |              |               | VoQ Chassis Support in SONiC |
 |            |              |               | VXLAN diff tool |

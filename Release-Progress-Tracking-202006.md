@@ -18,7 +18,6 @@ Note : Features that are moved out of 202006 release are given separate [table](
 | [Proxy ARP](https://github.com/Azure/SONiC/blob/master/doc/arp/Proxy%20Arp.md)| Ready for review    |  MLNX  |MSFT|   | Yes | |[1285](https://github.com/Azure/sonic-swss/pull/1285)-Merged |
 | Pytest 100% moved from ansible to Pytest|     |  MSFT<br>MLNX  |  |   | 84% done, 8 left  |  |  |
 | SPytest| 05/26/20    |  BRCM  |MSFT|   | Yes | |[1533](https://github.com/Azure/sonic-mgmt/pull/1533) - Merged  |
-| [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |  6/2   |  MLNX|  |   | will be cherry picked once merged |  | [4835](https://github.com/Azure/sonic-buildimage/pull/4835)-MergePending<br>[4829](https://github.com/Azure/sonic-buildimage/pull/4829)- Merged |
 | [Thermal control](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md)|     |  MLNX|Dell|   | Yes | |[73](https://github.com/Azure/sonic-platform-common/pull/73) - Merged<br>[777](https://github.com/Azure/sonic-utilities/pull/777) - Merged<br>[49](https://github.com/Azure/sonic-platform-daemons/pull/49)- Merged<br>[3949](https://github.com/Azure/sonic-buildimage/pull/3949)- Merged<br>[832](https://github.com/Azure/sonic-utilities/pull/832)- Merged |
 
 
@@ -56,5 +55,5 @@ Note : Features that are moved out of 202006 release are given separate [table](
 | [PDK - Platform Driver Development Framework](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md)| Merged    |  BRCM|MSFT<br>Dell|   |Expecting a closure once PR's are merged| Moved out | [3387](https://github.com/Azure/sonic-buildimage/pull/3387) - ApprovalPending &<br> NeedsConflictResolutions<br>[624](https://github.com/Azure/sonic-utilities/pull/624) - Merged<br>[62](https://github.com/Azure/sonic-platform-common/pull/62) - Merged|
 | [RADIUS AAA](https://github.com/Azure/SONiC/blob/3edad287edc79ea7e227648cba566a6ce347bf49/doc/aaa/radius_authentication.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/500) - ReviewPending| 10/29/19    |BRCM|  |   | Moved Out |[4220](https://github.com/Azure/sonic-buildimage/pull/4220) - ReviewPending <br>[830](https://github.com/Azure/sonic-utilities/pull/830) - ReviewPending|
 | Static Anycast Gateway| 04/21/20    |  BRCM  |  |   | Moved out | |
-
+| [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |  6/2   |  MLNX|  |   | will be cherry picked once merged |  | [4835](https://github.com/Azure/sonic-buildimage/pull/4835)-MergePending<br>[4829](https://github.com/Azure/sonic-buildimage/pull/4829)- Merged |
 
