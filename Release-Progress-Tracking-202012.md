@@ -41,7 +41,7 @@
 | SONiC shared headroom - enhanced configuration | ETA 9/15 |  MLNX | MSFT  | Need ETA  |  |
 | SONiC app extension(w/o orchagent) |   ETA : 8/30  | MLNX | BRCM |  ETA : Oct |  |
 | Support hardware reboot/reload reason (Streaming Telemetry) | August-end | MSFT | LNKD/<br>Intel  | October  | Need PR |
-| [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |  6/2   |  MLNX|  |   | will be cherry picked once merged |  | [4835](https://github.com/Azure/sonic-buildimage/pull/4835)-MergePending<br>[4829](https://github.com/Azure/sonic-buildimage/pull/4829)- Merged |
+| [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |  6/2   |  MLNX|  |   | [4835](https://github.com/Azure/sonic-buildimage/pull/4835)-MergePending<br>[4829](https://github.com/Azure/sonic-buildimage/pull/4829)- Merged |
 | Telemetry support for Multi-ASIC | Week of 8/10 to get ETA | MSFT  | LNKD/<br>Intel | | Need PR  | 
 | VoQ Chassis support in SONiC |  Aug   | Nokia |  |   |  |
 | VXLAN diff tool  |  Spec in Mid Aug   | MLNX | MSFT/<br>Intel  |   |  |
