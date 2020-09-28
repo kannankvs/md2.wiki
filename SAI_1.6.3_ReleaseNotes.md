@@ -1,5 +1,5 @@
 
-# SAI 1.6.2 Release Notes
+# SAI 1.6.3 Release Notes
 
 The Switch Abstraction Interface defines the APIs to provide a vendor-independent way of controlling forwarding elements, such as a switching ASIC, an NPU or a software switch in a uniform manner.
 
@@ -111,9 +111,10 @@ This section describes the SAI changes done for new features, enhancements on ex
 9.  saiport
 10. saiqosmap
 11. saiqueue
-12. saiswitch
-13. saitunnel
-14. saitypes
+12. sairouterinterface
+13. saiswitch
+14. saitunnel
+15. saitypes
 
 
 ### sah.h		
@@ -308,7 +309,6 @@ SAI_NEXT_HOP_GROUP_ATTR_CONFIGURED_SIZE
 SAI_NEXT_HOP_GROUP_ATTR_REAL_SIZE
    
 ```
-
 ### saiport.h	
 SAI port provides following functions:
 
@@ -356,6 +356,18 @@ H/w Egress Unicast Queue and H/w Multicast Egress (Broadcast, Unknown unicast, M
     /** H/w Fabric Queue. */
     SAI_QUEUE_TYPE_FABRIC_TX = 0x00000005,
 
+```
+
+### sairouterinterface.h	
+
+In this release, the sai router interface type for system port has been modified as mentioned below
+
+
+```
+   SAI_ROUTER_INTERFACE_ATTR_TYPE
+   
+    @condition SAI_ROUTER_INTERFACE_ATTR_TYPE == SAI_ROUTER_INTERFACE_TYPE_PORT or SAI_ROUTER_INTERFACE_ATTR_TYPE == SAI_ROUTER_INTERFACE_TYPE_SUB_PORT
+	
 ```
 
 ### saiswitch.h	
