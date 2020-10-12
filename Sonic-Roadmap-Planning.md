@@ -151,76 +151,13 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | VoQ Chassis Support in SONiC |
 |            |              |               | VXLAN diff tool |
 |            |              |               | VXLAN ping tool |
-|            |              |               |                                                              |
-| Backlog    |              |               |                          |
-|            |              |               | CLI framework|
-|            |              |               | L3 MLAG (Taken)          |
-|            |              |               | RDMA CLI enhancement     |
-|            |              |               | Virtual path for streaming telemetry (pushed off) |
-| 			 | 				|		    	| Port and Vlan configuration and validation (TBD) |
-|            |              |               | IP Helper |
-|            |              |               | Static Anycast Gateway |
-| 			 | 				| 		  	    |  |
-|            |              |               | **Routing** |
-| 			 | 			    |   			  | VRF support: BFD                                             |
-|            |              |               | VRF support: SSH                                             |
-|            |              |               | IPv4 Unnumbered interfaces                                   |
-|            |              |               | VRRP (incl. IPv6, active-active)                             |
-|            |              |               | OSPFv2                                                       |
-| 			 | 				| 	         	| DHCP Relay enhancements |
-| 			 | 			    | 	            |  |
-| 			 | 			    | 	  		    | **Switching** |
-| 			 | 				| 			    | NAT - rework  SAI next-hop tracking|
-| 			 | 				|			    | Static LAG |
-| 			 | 				|			    | LAG scaling (netlink) |
-| 			 | 				| 			    | RPVST+ |
-| 			 |				|			    | PVST IS-CLI |
-| 			 | 				|		        | IGMP Snooping |
-| 			 | 				|			    | Storm Control (BUM) |
-|  			 |				|			    |UDLD |
-| 			 | 				|		 	    | [STP/PVST](https://github.com/Azure/SONiC/pull/386) |
-| 			 | 				|			    |  |
-| 			 | 				|			    | **QoS** |
-| 			 | 				|	     		| ACL-based packet remark (DSCP) |
-|  			 | 				|			    |  |
-| 			 |				|			    | Instrumentation and Telemetry |
-|  			 | 				|			    | Packet timestamping |
-| 			 | 				|			    | [Thresholds (statistics)](https://github.com/Azure/SONiC/pull/429)|
-|  			 | 				|			    | Watermark snapshots |
-| 			 |				|			    |  |
-|  			 |				|			    | **Port Mgmt** |
-|  			 | 				|			    | External PHY/<br/>Gearbox manager |
-|  			 | 				|			    |  |
-|  			 |				|			    | **Servicability** |
-|  			 |				|			    | [Debug Framework](https://github.com/Azure/SONiC/pull/398) |
-| 			 |				|			    | [Error handling enhancements](https://github.com/Azure/SONiC/pull/391)|
-|  			 |				|			    | kdump |
-|  			 |				|			    | Memory tracking |
-| 			 | 				|			    |  |
-| 			 |				|			    | **Management** |
-|  			 |				|			    | Management Framework<br/>enhancements |
-|  			 | 				|			    | - Infra optimizations |
-|  			 | 		  		|			    | -Extended feature support<br> (IS-CLI, REST, gNMI) |
-|  			 |			    |			    | SNMP Traps |
-|  			 | 				|			    | SNMP IS-CLI |
-|  			 | 				|			    | SNMP Bridge MIBs |
-|  			 |				|			    | BroadView BST |
-| 			 |				|			    | [Inband Flow Analyzer](https://github.com/Azure/SONiC/pull/427) |
-| 			 |				|			    |  |
-|  			 | 				|			    | **Other** |
-| 			 | 				|			    | LinuxPTP |
-|  			 |				|			    |  |
-| 			 |				|			    | **Platform** |
-|  			 |				|			    | PDE enhancements<br/>(Platform 2.0, more tests) |
-|  			 |				| 		        |  |
-| 			 |				|			    | **Infrastructure** |
-| 			 |				|			    | Kernel optimizations<br/>(smaller) |
-|  			 |				|			    | Kernel 4.9.189 |
-|  			 |				|			    | Erase System<br/>Configuration files |
-|  			 | 				|			    | Core File Manager | 
-|            |              |               | Config Replace |
-
-
+|            |              |               |                 |
+| Backlog    |              |               |                 |
+|		     |			    | 				| BGP Add Path: https://tools.ietf.org/rfc/rfc7911.txt |
+|		     |			    | 				| BGP ExtComm: https://tools.ietf.org/rfc/rfc4360.txt |
+|		     |			    | 				| BGP Link bandwidth ExtComm: https://tools.ietf.org/pdf/draft-ietf-idr-link-bandwidth-07.pdf |
+|            |              |               | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/blob/f39c72147209aab8fec5deebb965bf4c91a1f876/doc/platform/nlapi/netlink_api_kernel_programming.md) |
+|            |              |               | SONiC shared headroom - enhanced configuration | 
 
 
 **NOTE**
