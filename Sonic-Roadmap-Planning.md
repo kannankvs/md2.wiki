@@ -137,7 +137,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | App extension with warmboot awareness |
 | 			 |              |               | Add FRR running configuration to tech support |
 | 			 |              |               | [Enable/Disable auto negotiation and speed setting with number of lanes](https://github.com/Azure/SONiC/blob/9b58ef06ab49b489e3aed287659100ce7be8c76a/doc/port_auto_neg/port-auto-negotiation-design.md#cli-enhancements)| 
-| 			 |              |               | TPID config support<br>[SONiC TPID Configuration Support by gechiang #681](https://github.com/Azure/SONiC/pull/681) | Oct-20 | MSFT | Nvidia- tbd | | Allow us to covert our PTF fanout switches to run SONiC OS |	
+| 			 |              |               | [TPID config support](https://github.com/Azure/SONiC/pull/681) | 
 | 			 |              |               | Error handling (swss) | 
 | 			 |              |               | 100% SONiC YANG model |
 | 			 |              |               | Testcase/Testbed Infrastructure |
