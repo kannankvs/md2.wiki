@@ -131,8 +131,8 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |SONiC.202106| 06/30/2021   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106) |
 | 			 |              |               | Telemetry for Multi-ASIC |
 |			 |				|				| Dynamic port breakout |
-| 			 |              |               | Dynamic policy based hashing| 
-| 			 |              |               | DHCP relay IPv6 support | 
+| 			 |              |               | [Dynamic policy based hashing](https://github.com/Azure/SONiC/blob/6af2959ee5829f801409fc833389e78802d5258a/doc/pbh/pbh-design.md) | 
+| 			 |              |               | [DHCP relay IPv6 support](https://github.com/Azure/SONiC/blob/04a14bdf2805b3d3ed5e07b65062958568886e44/doc/DHCPv6_Relay/DHCPv6_Relay_HLD.md) | 
 | 			 |              |               | App extension CLI generation tool |
 | 			 |              |               | App extension with warmboot awareness |
 | 			 |              |               | Add FRR running configuration to tech support |
@@ -142,9 +142,9 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | 100% SONiC YANG model |
 | 			 |              |               | Testcase/Testbed Infrastructure |
 | 			 |              |               | SONiC fanout support | 
-| 			 |              |               | Inband mgmt VRF |
+| 			 |              |               | [Inband mgmt VRF](https://github.com/venkatmahalingam/SONiC/blob/7781c097a92d9fbac3fc2fe2f8c6ce175839f473/doc/vrf/SONiC_in_band_mgmt_via_mgmt_Vrf_HLD.md) |
 | 			 |              |               | SRv6 support |
-| 			 |              |               | SONiC for MPLS Dataplane |
+| 			 |              |               | [SONiC for MPLS Dataplane](https://github.com/Azure/SONiC/blob/364fcae0438ed583270b56319dcfcb91e20b918a/doc/mpls/MPLS_hld.md) |
 | 			 |              |               | [Better route scalability with multiple next-hops](https://github.com/Azure/SONiC/pull/712) |
 | 			 |              |               | [IPv6 Link Local and BGP Unnumbered](https://github.com/Azure/SONiC/pull/625) |
 | 			 |              |               | [MC-LAG (L2)](https://github.com/Azure/SONiC/pull/596) |
