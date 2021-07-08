@@ -31,6 +31,6 @@ Go back to [Roadmap Page](https://github.com/Azure/SONiC/wiki/Sonic-Roadmap-Plan
 | Host interface trap counter|   |Nvidia | | |  | | | ARP, DHCP, LLDP|
 | Generic  counters (Flow counters)|   |Nvidia | | |  | | | [SAI-Proposal-Generic-Counters](https://github.com/opencomputeproject/SAI/blob/master/doc/SAI-Proposal-Generic-Counters.md)|
 | System with zero port support|   |Nvidia | |  | | | | |
-| One line command to extract multiple DBs info of a SONiC component |   |Nvidia | | |  | | | |
-| BRCM contribution List|   |BRCM | | |  | | |Infrastructure enhancement for debuggability. Debug command to retrieve config, application and ASIC DBs per component |
+| One line command to extract multiple DBs info of a SONiC component |   |Nvidia | | |  | | | Infrastructure enhancement for debuggability. Debug command to retrieve config, application and ASIC DBs per component  |
+| BRCM contribution List|   |BRCM | | |  | | ||
 | DELL contribution List |   |Dell | | |  | | | |
