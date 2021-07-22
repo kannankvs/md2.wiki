@@ -218,7 +218,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | L2 Dot1Q tunneling support |
 | 			 |              |               | Telemetry for Chassis |
 | 			 |              |               | Telemetry for BGP | 
-| 			 |              |               | Deprecating Python2 platform daemons |
 | 			 |              |               | [MACSec support in Chassis](https://github.com/Pterosaur/SONiC/blob/fdbaa116fdc4579c67974e70efcce3c882801fcf/doc/macsec/MACsec_hld.md) |
 | 			 |              |               | (Test) Testbed v2 |
 | 			 |              |               | Enabling IS-IS in the dataplane |
@@ -247,7 +246,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | Gearbox part 2 |
 | 			 |              |               | libebpf support and usage |
   
-
 
 **NOTE**
 * Platform APIs will be backwards compatible in 201908, will be cut over to new APIs in the next release
