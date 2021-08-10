@@ -3,7 +3,7 @@ Please scroll right to see additional information (SAI, Priority & Description)
 
 Go back to [Roadmap Page](https://github.com/Azure/SONiC/wiki/Sonic-Roadmap-Planning)
 
-| Feature| HLD<br/>Review<br/>Date | Test Plan Ready for Review ETA | Owner| Code<br>Review<br>Owner| Test PR Ready for Review ETA | Code<br>Review<br>Date | Code PR<br>Status |SAI Change | Priority/Conf<br>(High/Low) | Description   | 
+| Feature| HLD<br/>Review<br/>Date | Test Plan Ready for Review ETA | Owner| Code<br>Review<br>Owner| Code<br>Review<br>Date | Test PR Ready for Review ETA | Code PR<br>Status |SAI Change | Priority/Conf<br>(High/Low) | Description   | 
 | ------ | ------- | -----|---------| ------------ | ------- |------- |------- |------|------|------|
 | PINS | July 15 | |Intel,<br> Google | Microsoft,<br> Intel,<br> ONF | Aug 30 | | |Yes | |PINS (P4 Integrated Network Stack), a P4Runtime (P4RT) based SDN interface for SONiC |
 | [Class-Based Forwarding](https://github.com/Azure/SONiC/blob/e65d05a32761ea1c50c170008b22410879dce300/doc/cbf/cbf_hld.md)<br> [HLD](https://github.com/Azure/SONiC/pull/796) - Open | July 7 | |Metaswitch<br>(MSFT) |Intel | Aug 30 | | |Yes,<br>Class-Based Forwarding by j-bos PR [1193](https://github.com/opencomputeproject/SAI/pull/1193) | |Policy-based tunnel selection |
