@@ -15,15 +15,12 @@
 
 # Routing/Switching Features
 * [BGP/Neighbor-down fib-accelerate](https://github.com/Azure/SONiC/blob/gh-pages/doc/sonic-ecmp-acceleration.docx)
-* [IPv6 ACL](https://github.com/Azure/SONiC/blob/gh-pages/doc/ACL-enhancements-on-SONIC.docx)
-* [Egress ACL bug fix and ACL CLI enhancement](https://github.com/Azure/SONiC/blob/dfa7e58292deb4d7b10d1e0ca73f296cd206e9d2/doc/acl/egress-acl-bug-fix-description.md)
 * [Routing Stack Graceful Restart](https://github.com/Azure/SONiC/blob/dcac72377f23521a394694214678ea4450f6f70a/doc/routing-warm-reboot/Routing_Warm_Reboot.md)
 * [Basic VRF and L3 VXLAN](https://github.com/Azure/SONiC/blob/master/doc/vxlan/Vxlan_hld.md) 
 * BGP-EVPN support(type 5), (related HLD [Fpmsyncd](https://github.com/Azure/SONiC/pull/375),[Vxlanmgr](https://github.com/Azure/SONiC/pull/369),[template](https://github.com/Azure/sonic-buildimage/pull/2838/files))
 * [VRF](https://github.com/Azure/SONiC/blob/master/doc/vrf/sonic-vrf-hld.md)
 * [MLAG](https://github.com/Azure/SONiC/pull/325)
 * [NAT](https://github.com/Azure/SONiC/pull/390) 
-* [Egress mirroring support & ACL action capability check](https://github.com/Azure/SONiC/blob/master/doc/acl/acl_stage_capability.md)
 * [L3 performance and scaling enhancements](https://github.com/Azure/SONiC/blob/89abd4938d792215b75d801e87b47ccf2c22f111/doc/L3_performance_and_scaling_enchancements_HLD.md)
 * [NAT in SONiC](https://github.com/kirankella/SONiC/blob/nat_doc_changes/doc/nat/nat_design_spec.md)
 * [Proxy ARP](https://github.com/Azure/SONiC/blob/master/doc/arp/Proxy%20Arp.md)
@@ -40,7 +37,6 @@
 * [Asymmetric PFC](https://github.com/Azure/SONiC/wiki/Asymmetric-PFC-High-Level-Design) 
 * [PFC Watermark](https://github.com/Azure/SONiC/blob/master/doc/watermarks_HLD.md)
 * [Sub-port support](https://github.com/Azure/SONiC/pull/420)
-* [Egress mirroring and ACL action support check via SAI](https://github.com/Azure/SONiC/pull/411)
 * [Configurable drop counters](https://github.com/Azure/SONiC/pull/434)
 * [Configurable Drop Counters in SONiC](https://github.com/Azure/SONiC/blob/master/doc/drop_counters/drop_counters_HLD.md)
 * [Egress shaping (port, queue)](https://github.com/Azure/SONiC/blob/41e55d2762e9267454a4910b42a1eb7ad07acda8/doc/qos/scheduler/SONiC_QoS_Scheduler_Shaper.md)
@@ -92,6 +88,11 @@
 * [ONIE FW tools](https://github.com/sujinmkang/SONiC/blob/357485991d768a9fa78873bb083e3979fbc5cf71/doc/fwutil/fwutil.md)
 * [PDDF advance to SONiC Platform 2.0, BMC](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md)
 
+# Security
+* [IPv6 ACL](https://github.com/Azure/SONiC/blob/gh-pages/doc/ACL-enhancements-on-SONIC.docx)
+* [Egress ACL bug fix and ACL CLI enhancement](https://github.com/Azure/SONiC/blob/dfa7e58292deb4d7b10d1e0ca73f296cd206e9d2/doc/acl/egress-acl-bug-fix-description.md)
+* [Egress mirroring support & ACL action capability check](https://github.com/Azure/SONiC/blob/master/doc/acl/acl_stage_capability.md)
+* [Egress mirroring and ACL action support check via SAI](https://github.com/Azure/SONiC/pull/411)
 
 
 Please refer to [SONiC Roadmap page](https://github.com/Azure/SONiC/wiki/Sonic-Roadmap-Planning) for which release, a particular feature is in. 
