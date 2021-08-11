@@ -10,6 +10,7 @@
 * [HW resource monitor](https://github.com/Azure/SONiC/blob/master/doc/DUT_monitor_HLD.md)
 * [SSD diagnostic tolling](https://github.com/Azure/SONiC/blob/master/doc/ssdhealth_design.md)
 * [PSU and FAN LED management](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md)
+* [Port Mirroring](https://github.com/Azure/SONiC/blob/e8c86d1b3a03d6320727ff148966081869461e4a/doc/SONiC_Port_Mirroring_HLD.md)
 * [SONiC entity MIB extensions](https://github.com/Azure/SONiC/blob/0e53548a8f1023d1be2a1dffd62737c7a1b18a2e/doc/snmp/extension-to-physical-entity-mib.md)
 
 
@@ -18,6 +19,7 @@
 * [Routing Stack Graceful Restart](https://github.com/Azure/SONiC/blob/dcac72377f23521a394694214678ea4450f6f70a/doc/routing-warm-reboot/Routing_Warm_Reboot.md)
 * [Basic VRF and L3 VXLAN](https://github.com/Azure/SONiC/blob/master/doc/vxlan/Vxlan_hld.md) 
 * BGP-EVPN support(type 5), (related HLD [Fpmsyncd](https://github.com/Azure/SONiC/pull/375),[Vxlanmgr](https://github.com/Azure/SONiC/pull/369),[template](https://github.com/Azure/sonic-buildimage/pull/2838/files))
+* [BFD - SW - 100ms interval from FRR](https://github.com/Azure/SONiC/pull/383)
 * [VRF](https://github.com/Azure/SONiC/blob/master/doc/vrf/sonic-vrf-hld.md)
 * [MLAG](https://github.com/Azure/SONiC/pull/325)
 * [NAT](https://github.com/Azure/SONiC/pull/390) 
@@ -28,7 +30,6 @@
 * [Consistent ECMP support (fine grain ECMP)](https://github.com/anish-n/SONiC/blob/e5cdb3d9337026a98d6be5d558126926a4e959e4/doc/ecmp/fine_grained_next_hop_hld.md)
 * [EVPN/VXLAN](https://github.com/Azure/SONiC/blob/7fbda34ee3315960c164a0c202f39c2ec515cfc3/doc/vxlan/EVPN/EVPN_VXLAN_HLD.md)
 * [FRR BGP NBI](https://github.com/Azure/SONiC/blob/48e9012c548528b6528745bda9d75b4164e785eb/doc/mgmt/SONiC_Design_Doc_Unified_FRR_Mgmt_Interface.md)
-* [Gearbox](https://github.com/Azure/SONiC/blob/master/doc/gearbox/gearbox_mgr_design.md)
 * [Multi-ASIC 202006](https://github.com/Azure/SONiC/blob/ebe4f4b695af5d2dbd23756d3cff03aef0a0c880/doc/multi_asic/SONiC_multi_asic_hld.md)
 
 
@@ -53,7 +54,6 @@
 * [Management Framework](https://github.com/Azure/SONiC/pull/436)
 * [Build time improvements](https://github.com/Azure/SONiC/pull/419)
 * [Log analyzer to pytest](https://github.com/Azure/SONiC/pull/421)
-* [BFD - SW - 100ms interval from FRR](https://github.com/Azure/SONiC/pull/383)
 * [Debug Framework](https://github.com/Azure/SONiC/pull/398)
 * [Inband Flow Analyzer](https://github.com/Azure/SONiC/pull/427)
 * [L2 functional and performance enhancements](https://github.com/Azure/SONiC/pull/379) 
@@ -67,7 +67,6 @@
 * [D-Bus to Host Communications](https://github.com/Azure/SONiC/blob/master/doc/mgmt/Docker%20to%20Host%20communication.md)
 * [Dynamic port breakout](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md)
 * [FW utils extension](https://github.com/Azure/SONiC/blob/master/doc/fwutil/fwutil.md)
-* [Port Mirroring](https://github.com/Azure/SONiC/blob/e8c86d1b3a03d6320727ff148966081869461e4a/doc/SONiC_Port_Mirroring_HLD.md)
 * [SPytest](https://github.com/Azure/sonic-mgmt/blob/master/spytest/Doc/intro.md)
 * [Container warm restart (BGP/TeamD/SWSS/SyncD)](https://github.com/Azure/SONiC/blob/0c177995044316b898fc355456d9b6e8df72b522/doc/warm-reboot/SONiC_Warmboot.md)
 * [CoPP Config/Management](https://github.com/Azure/SONiC/blob/fdc7cff16b7f42f1a1b01dd506279e3e9f9269cb/doc/copp/CoPP%20Config%20and%20Management.md)
@@ -87,6 +86,8 @@
 * [Kubernetes (docker to be controlled by Kubernetes)](https://github.com/renukamanavalan/SONiC/blob/kube_systemd/doc/kubernetes/Kubernetes-support.md)
 * [ONIE FW tools](https://github.com/sujinmkang/SONiC/blob/357485991d768a9fa78873bb083e3979fbc5cf71/doc/fwutil/fwutil.md)
 * [PDDF advance to SONiC Platform 2.0, BMC](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md)
+* [Gearbox](https://github.com/Azure/SONiC/blob/master/doc/gearbox/gearbox_mgr_design.md)
+
 
 # Security
 * [IPv6 ACL](https://github.com/Azure/SONiC/blob/gh-pages/doc/ACL-enhancements-on-SONIC.docx)
