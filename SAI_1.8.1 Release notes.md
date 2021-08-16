@@ -83,8 +83,8 @@ The PR related to this feature is available at PR#[1182](https://github.com/open
 
 This implementation defines missing support for MPLS as compared to equivalent IPv4/IPv6 support:
 
-bulking APIs for MPLS in-segment entries
-per-RIF enable/disable of MPLS family
+*	bulking APIs for MPLS in-segment entries 
+*	per-RIF enable/disable of MPLS family
 
 SAI bulk  create/remove/get/set has been added part of saimpls.h 
 
