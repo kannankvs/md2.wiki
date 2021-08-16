@@ -313,7 +313,7 @@ SAI_SWITCH_ATTR_SWITCH_HARDWARE_INFO is the right attribute to be used to provid
 
 *	GB Phy SAI is expected to parse the SAI_SWITCH_ATTR_SWITCH_HARDWARE_INFO to determine the phy_id along with interface name for each phySAI
 
-type sai_s8_list_t attribute has been added with below code for saiswitch.h file
+typedef sai_s8_list_t attribute has been modified with below code for saiswitch.h file
 
 ```````````````
 * Example: Like PCI location, I2C address, MDIO address, MDIO bus SysFS information etc.
