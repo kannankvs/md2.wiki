@@ -476,9 +476,10 @@ added part of typedef sai_acl_entry_attr_t
     SAI_ACL_STAGE_PRE_INGRESS,
 
 
-``````````````````````
+```````````````````````
 
-### PRBS RX State Data Type #1179
+
+#### PRBS RX State Data Type #1179
 
 This implementation is to Read Only attribute for getting Rx error count. There are multiple SAI attributes/stat-id (viz., SAI_PORT_ATTR_PRBS_RX_STATE, SAI_PORT_ATTR_PRBS_RX_STATUS, SAI_PORT_PRBS_RX_STATUS_LOCK_WITH_ERRORS) for PORT PRBS status. It depends on the underlying ASIC as to which of these attributes are applicable. The suggestion was that the application would first query SAI_PORT_ATTR_PRBS_RX_STATE. If the SAI implementation returns that the attribute is unsupported, the application would then fallback to query the existing SAI_PORT_ATTR_PRBS_RX_STATUS and SAI_PORT_PRBS_RX_STATUS_LOCK_WITH_ERRORS.
 
