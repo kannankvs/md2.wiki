@@ -28,6 +28,8 @@ saimacsec.h
      
 ```````````````
 
+The PR related to this feature is available at [PR#1172](https://github.com/opencomputeproject/SAI/pull/1172)
+
 ### Separate XPN configuration attribute from read-only attribute #1169
 
 Added a new read-only current XPN (available for both ingress and egress) and separate from the egress attribute for setting initial XPN value.
@@ -51,6 +53,8 @@ SAI_MACSEC_SA_ATTR_CONFIGURED_EGRESS_XPN,
 
 ```````````````
 
+The PR related to this feature is available at [PR#1169](https://github.com/opencomputeproject/SAI/pull/1169)
+
 ### Do not call sai_metadata_sai get APIs if they are not allocated #1182
 
 New asic - fabric - doesn't have attributes like VLAN, HOSTIF etc. So Broadcom SAI will not allocate these APIs or function pointers of those API objects are not allocated. This causes attempts that try to get/read these attributes to fail. So sai discovery for fabric will crash.
@@ -72,6 +76,8 @@ The below code changes have been made in parse.pl for sub ProcessGet.
         WriteSource "}";
 
 ````````````
+
+The PR related to this feature is available at PR#[1182](https://github.com/opencomputeproject/SAI/pull/1182)
 
 ### Enhancements for MPLS support #1181
 
@@ -178,6 +184,8 @@ typedef sai_status_t (*sai_bulk_get_inseg_entry_attribute_fn)(
 
 
 ```````````````
+
+The PR related to this feature is available at PR#[1181](https://github.com/opencomputeproject/SAI/pull/1181)
 
 ### Switch scoped tunnel attributes #1173
 
@@ -293,6 +301,8 @@ typedef enum _sai_switch_tunnel_attr_t
 
 ``````````````````````
 
+The PR related to this feature is available at PR#[1173](https://github.com/opencomputeproject/SAI/pull/1173)
+
 ### Add SAI_SWITCH_ATTR_SWITCH_HARDWARE_INFO format for GB MDIO sysfs access #1171
 
 SAI_SWITCH_ATTR_SWITCH_HARDWARE_INFO is the right attribute to be used to provide the each Phy information for mdio sysfs driver support
@@ -313,6 +323,8 @@ type sai_s8_list_t attribute has been added with below code for saiswitch.h file
 * set and separated by "/", which should be formatted as {interface_name}/{phy_id}
 
 ```````````````
+
+The PR related to this feature is available at PR#[1171](https://github.com/opencomputeproject/SAI/pull/1171)
 
 ### Override VRF #1186
 
@@ -336,6 +348,8 @@ The below code is added part of typedef sai_switch_attr_t for saiswitch.h file.
 
 ``````````````````````
 
+The PR related to this feature is available at PR#[1186](https://github.com/opencomputeproject/SAI/pull/1186)
+
 ### Add attribute to query available packet DMA pool size #1198
 
 This change implements the addition of more attribute for querying available packet DMA pool size. This can be used for accounting for and debugging allocations from packet DMA pool.
@@ -356,6 +370,8 @@ The below code is added part of typedef sai_switch_attr_t for saiswitch.h file.
 
 ``````````````````````
 
+The PR related to this feature is available at PR#[1198](https://github.com/opencomputeproject/SAI/pull/1198)
+
 ### Allow multiple sai_macsec objects associated with 1 sai_switch object #1199
 
 This change allows the multiple objects associationed with sai switch object by changing the type in saiswitch.h file for typedef sai_switch_attr_t
@@ -372,6 +388,8 @@ This change allows the multiple objects associationed with sai switch object by 
 ***    SAI_SWITCH_ATTR_MACSEC_OBJECT_LIST, ***
 
 ``````````````````````
+
+The PR related to this feature is available at PR#[1199](https://github.com/opencomputeproject/SAI/pull/1199)
 
 ### SAI versioning #1183
 
@@ -417,6 +435,8 @@ The below code has been added part of saiversion.h file.
 #define SAI_API_VERSION SAI_VERSION(SAI_MAJOR, SAI_MINOR, SAI_REVISION)
 
 ``````````````````````
+
+The PR related to this feature is available at PR#[1183](https://github.com/opencomputeproject/SAI/pull/1183)
 
 ### Packet header based VRF classification #1185
 
@@ -478,6 +498,7 @@ added part of typedef sai_acl_entry_attr_t
 
 ```````````````````````
 
+The PR related to this feature is available at PR#[1185](https://github.com/opencomputeproject/SAI/pull/1185)
 
 #### PRBS RX State Data Type #1179
 
@@ -548,6 +569,8 @@ Added code under typedef sai_attr_value_type_t
 
 ``````````````````````
 
+The PR related to this feature is available at PR#[1179](https://github.com/opencomputeproject/SAI/pull/1179)
+
 ### Add switch attributes for hash offset configuration. #1195
 
 This implements the ability to specify the hash offset (rotation) in addition to the hash seed for ecmp and LAG.
@@ -586,6 +609,8 @@ typedef sai_switch_attr_t
 
 ``````````````````````
 
+The PR related to this feature is available at PR#[1195](https://github.com/opencomputeproject/SAI/pull/1195)
+
 ### Add source/dest/double NAPT entry available attributes #1194
 
 This implements the attributes for Source/Destination/Double NAPT entries in saiswitch. Attributes to query Available SNAT, DNAT, DOUBLE_NAT entries are already part of saiswitch. These new attributes are for port-based NAT entries. Some hardware use separate table for NAPT entries and these new attributes can be used to query available entries for port-based SNAT/DNAT/Double_nat entries.
@@ -621,6 +646,8 @@ Added below code for saiswitch.h file for typedef sai_switch_attr_t
 ``````````````````````
 
 
+The PR related to this feature is available at PR#[1194](https://github.com/opencomputeproject/SAI/pull/1194)
+
 ### Updated SAI_NEIGHBOR_ENTRY_ATTR_ENCAP_INDEX and deprecated SAI_NEIGHBOR_ENTRY_ATTR_ENCAP_IMPOSE_INDEX #1202
 
 
@@ -648,6 +675,8 @@ The below modification has been done for saineighbor.h file
 
 ``````````````````````
 
+The PR related to this feature is available at PR#[1202](https://github.com/opencomputeproject/SAI/pull/1202)
+
 ### Tunnel loopback packet action as resource #1163
 
 The attribute SAI_TUNNEL_ATTR_LOOPBACK_PACKET_ACTION is marked as resource and can be queried using the sai_object_type_get_availability API.
@@ -658,6 +687,8 @@ The attribute SAI_TUNNEL_ATTR_LOOPBACK_PACKET_ACTION is marked as resource and c
 *	SONiC will configure 1 tunnel with packet action as drop and call the query API.
 *	SAI will return 3 and so forth
 
+
+The PR related to this feature is available at PR#[1163](https://github.com/opencomputeproject/SAI/pull/1163)
 
 ### Add IPv6 flow label hash attribute. #1192
 
@@ -673,13 +704,19 @@ The below code is added part of typedef sai_native_hash_field_t for saihash.h fi
 
 ``````````````````````
 
+The PR related to this feature is available at PR#[1192](https://github.com/opencomputeproject/SAI/pull/1192)
+
 ### Remove obsolete stub folder #1168
 
 This request is to remove the stub folder which was part of SAI. Hence stub_sai.h file was removed.
 
 
+The PR related to this feature is available at PR#[1168](https://github.com/opencomputeproject/SAI/pull/1168)
+
 ### Support for ACL extensions in metadata #1178
 
 SAI sanitychecker doesn't expect any extensions to be developed for ACL attributes. This implementation aims to add support by adding checks whether the 'under-check-attribute' is an extension attribute. The value range for an attribute between SAI_ACL_ENTRY_ATTR_ACTION_START and SAI_ACL_ENTRY_ATTR_ACTION_END is valid only for non-extensions. The extensions are to have attributes beyond SAI_ACL_ENTRY_ATTR_ACTION_END. This implementation allows the range check to be conditional for extension attributes.
 
+
+The PR related to this feature is available at PR#[1178](https://github.com/opencomputeproject/SAI/pull/1178)
 
