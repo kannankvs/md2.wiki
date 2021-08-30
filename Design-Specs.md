@@ -15,7 +15,7 @@
 
 # Routing/Switching Features
 * [Basic VRF and L3 VXLAN](https://github.com/Azure/SONiC/blob/master/doc/vxlan/Vxlan_hld.md) 
-* {BFD-Enhancement](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)
+* [BFD-Enhancement](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)
 * [BFD - SW - 100ms interval from FRR](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)
 * BGP-EVPN support(type 5), (related HLD [Fpmsyncd](https://github.com/Azure/SONiC/pull/375),[Vxlanmgr](https://github.com/Azure/SONiC/pull/369),[template](https://github.com/Azure/sonic-buildimage/pull/2838/files))
 * [BGP/Neighbor-down fib-accelerate](https://github.com/Azure/SONiC/blob/gh-pages/doc/sonic-ecmp-acceleration.docx)
