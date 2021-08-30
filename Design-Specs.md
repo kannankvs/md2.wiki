@@ -69,7 +69,7 @@
 * [Thermal control](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md)
 * [Warm Reboot](https://github.com/Azure/SONiC/blob/master/doc/warm-reboot/SONiC_Warmboot.md)
 * [ZTP](https://github.com/Azure/SONiC/blob/master/doc/ztp/ztp.md)
-* AAA - [Radius_Auth](https://github.com/Azure/SONiC/blob/master/doc/aaa/radius_authentication.md), [TACACS+ Auth](https://github.com/Azure/SONiC/blob/master/doc/aaa/TACACS%2B%20Authentication.md), [AAA Improvements](https://github.com/Azure/SONiC/tree/master/doc/aaa/AAA%20Improvements)
+* AAA - ([Radius_Auth](https://github.com/Azure/SONiC/blob/master/doc/aaa/radius_authentication.md), [TACACS+ Auth](https://github.com/Azure/SONiC/blob/master/doc/aaa/TACACS%2B%20Authentication.md), [AAA Improvements](https://github.com/Azure/SONiC/tree/master/doc/aaa/AAA%20Improvements))
 
 
 # Platform Related
