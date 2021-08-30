@@ -15,6 +15,7 @@
 
 # Routing/Switching Features
 * [Basic VRF and L3 VXLAN](https://github.com/Azure/SONiC/blob/master/doc/vxlan/Vxlan_hld.md) 
+* {BFD-Enhancement](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)
 * [BFD - SW - 100ms interval from FRR](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)
 * BGP-EVPN support(type 5), (related HLD [Fpmsyncd](https://github.com/Azure/SONiC/pull/375),[Vxlanmgr](https://github.com/Azure/SONiC/pull/369),[template](https://github.com/Azure/sonic-buildimage/pull/2838/files))
 * [BGP/Neighbor-down fib-accelerate](https://github.com/Azure/SONiC/blob/gh-pages/doc/sonic-ecmp-acceleration.docx)
@@ -68,6 +69,7 @@
 * [Thermal control](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md)
 * [Warm Reboot](https://github.com/Azure/SONiC/blob/master/doc/warm-reboot/SONiC_Warmboot.md)
 * [ZTP](https://github.com/Azure/SONiC/blob/master/doc/ztp/ztp.md)
+* AAA - [Radius_Auth](https://github.com/Azure/SONiC/blob/master/doc/aaa/radius_authentication.md), [TACACS+ Auth](https://github.com/Azure/SONiC/blob/master/doc/aaa/TACACS%2B%20Authentication.md), [AAA Improvements](https://github.com/Azure/SONiC/tree/master/doc/aaa/AAA%20Improvements)
 
 
 # Platform Related
@@ -86,6 +88,7 @@
 * [Egress ACL bug fix and ACL CLI enhancement](https://github.com/Azure/SONiC/blob/dfa7e58292deb4d7b10d1e0ca73f296cd206e9d2/doc/acl/egress-acl-bug-fix-description.md)
 * [Egress mirroring and ACL action support check via SAI](https://github.com/Azure/SONiC/blob/master/doc/acl/acl_stage_capability.md)
 * [IPv6 ACL](https://github.com/Azure/SONiC/blob/gh-pages/doc/ACL-enhancements-on-SONIC.docx)
+
 
 Please refer to [SONiC Roadmap page](https://github.com/Azure/SONiC/wiki/Sonic-Roadmap-Planning) for which release, a particular feature is in. 
  
