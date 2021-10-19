@@ -105,7 +105,7 @@ Find below the steps to raise a Pull Request for the HLD document as well as for
 
 The below example [PR#806](https://github.com/Azure/SONiC/pull/806) defines the md format followed in updating the HLD PR's within the code PRs.
 
-'''
+```
 Example :
 
 | Repo  | PR title | State |
@@ -122,7 +122,7 @@ sonic-swss defines the repo name
 EVPN VxLAN enhancement to support P2MP tunnel based programming for Layer2 extension defines the PR title and
 GitHub issue/pull request detail describes the current state of the PR
 
-'''
+```
 
 ## How to file an Issue ?
 1. Issues should be filed under https://github.com/Azure/sonic-buildimage/issues;
