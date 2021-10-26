@@ -125,7 +125,7 @@ GitHub issue/pull request detail describes the current state of the PR
 The above MD file format updation will be reflected in HLD PR page as shown below
 
 ```
-![Code PR Page View](images/PR_example.png)
+![Code PR Page View]("The above MD file format updation will be reflected in HLD PR page as shown below" images/PR_example.png)
 
 
 ## How to file an Issue ?
