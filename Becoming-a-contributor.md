@@ -106,7 +106,7 @@ Find below the steps to raise a Pull Request for the HLD document as well as for
 The below example [PR#806](https://github.com/Azure/SONiC/pull/806) defines the md format followed in updating the HLD PR's within the code PRs.
 
 ```
-Example :
+MD file format to be followed in HLD PR for updating the Code PR's :
 
 | Repo  | PR title | State |
 | ----------------- | ----------------- | ----------------- |
@@ -116,11 +116,13 @@ Example :
 | sonic-swss | [VxLAN Tunnel Counters and Rates implementation](https://github.com/Azure/sonic-swss/pull/1859 [github.com]) | ![GitHub issue/pull request detail](https://img.shields.io/github/pulls/detail/state/Azure/sonic-swss/1859 [img.shields.io]) |
 
 
-In the Example above,
+In the MD file format above,
 
 sonic-swss defines the repo name
 EVPN VxLAN enhancement to support P2MP tunnel based programming for Layer2 extension defines the PR title and
 GitHub issue/pull request detail describes the current state of the PR
+
+The above MD file format updation will be reflected in HLD PR page as shown below
 
 ```
 ![Code PR Page View](images/PR_example.png)
