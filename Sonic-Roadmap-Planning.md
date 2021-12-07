@@ -177,6 +177,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | Backlog    |              |               |                 |
 |          	 |              |               | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA20Improvements/AAA%20Improvements.md) |
 | 			 |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
+| 			 |              |               | ACL UDF |
 | 			 |              |               | Align crmorch with sai_object_type_get_availability |
 | 			 |              |               | ARP Refresh |
 | 			 |              |               | App extension with warmboot awareness |
@@ -190,6 +191,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [CPU Queues](https://github.com/Azure/SONiC/pull/743) |
 | 			 |              |               | [Distributed VOQ architecture HLD](https://github.com/Azure/SONiC/blob/a9b221e3252e5ef3a45d18f615c23d3794f39a5b/doc/voq/voq_hld.md)
 | 			 |              |               | Deprecating Python2 platform daemons |
+| 			 |              |               | DHCP relay IPv6 support |
 | 			 |              |               | DPB Reconcile |
 | 			 |              |               | Dynamic CoPP reconcile | 
 | 			 |              |               | Enabling IS-IS in the dataplane |
@@ -200,6 +202,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Fabric Port support for SONiC](https://github.com/Azure/SONiC/blob/2e1f699a3ba1dbf88abeecb192f6bb5e390b8b8a/doc/chassis/fabric.md)
 |            |              |               | Flow-based Services (incl. packet DSCP remark) |
 | 			 |              |               | Gearbox part 2 |
+| 			 |              |               | Generic counters (Flow counters) |
 | 			 |              |               | [Inband port support for Chassis](https://github.com/Azure/SONiC/pull/639)
 | 			 |              |               | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/pull/493) |
 | 			 |              |               | [Klish CLI for show-tech support](https://github.com/Azure/SONiC/blob/d0986fb74c0210bb4661ede3674ca2a7eb367432/doc/mgmt/SONiC%20Management%20Framework%20Show%20Techsupport%20HLD.md)  |
@@ -224,15 +227,21 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | Segment Routing support in SONiC | 
 | 			 |              |               | Sflow with remote collector |
 | 			 |              |               | [Show running enhancement](https://github.com/Azure/SONiC/pull/838) |  
+| 			 |              |               | SNMPd Enhancements |
 |            |              |               | SONiC shared headroom - enhanced configuration | 
 |            |              |               | SONiC new polling counters for counters which has extend CPU req.|
 |          	 |              |               | SONiC app extension (w/o orchagent)|
 | 			 |              |               | SONiC fanout support |
+| 			 |              |               | SONiC IPSEC support |
+| 			 |              |               | SONiC NAT Scaling |
 | 			 |              |               | 100% SONiC YANG model | 
 | 			 |              |               | Static Anycast Gateway |
 | 			 |              |               | [Storm Control (BUM)](https://github.com/Azure/SONiC/blob/453ca2acb11ef551cd7b859705f7bf6234ad9b5f/doc/bum_storm_control/bum_storm_control_hld.md) |
+| 			 |              |               | STP/PVST |
 | 			 |              |               | [System Ready Enhancements](https://github.com/Azure/SONiC/pull/875/files) |
 | 			 |              |               | [System with zero port support](https://github.com/Azure/SONiC/pull/900) |
+| 			 |              |               | TDR support for 1G Cu SFP |
+| 			 |              |               | Testcase/Testbed Infrastructure |
 | 			 |              |               | Telemetry for Chassis |
 | 			 |              |               | Telemetry for BGP | 
 | 			 |              |               | (Test) Testbed v2 |
