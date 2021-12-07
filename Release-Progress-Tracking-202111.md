@@ -32,7 +32,7 @@ Go back to [Roadmap Page](https://github.com/Azure/SONiC/wiki/Sonic-Roadmap-Plan
 | [Upgrade  SONiC init flow](https://github.com/shlomibitton/SONiC/blob/3420edc04027d037e4fc0119b7b5a2773f743afd/doc/Query_Stats_Capability/Query_Stats_Capability_HLD.md) <br> [HLD](https://github.com/Azure/SONiC/pull/871) - Merged | N/A | |Nvidia | TBD | | |  |Yes| |Utilize query statistics SAI API  |
 | VXLAN src port configuration |N/A | |Nvidia | Intel | Aug 30 |  | [1205](https://github.com/opencomputeproject/SAI/pull/1205) - Merged | Yes [1205](https://github.com/opencomputeproject/SAI/pull/1205) | |Controlling the fixed/hash Bits and port range |
 
-*** Deferred Features to Next Release ***
+### Deferred Features to Next Release
 
 | Feature| HLD<br/>Review<br/>Date | Test Plan Ready for Review ETA | Owner| Code<br>Review<br>Owner| Code<br>Review<br>Date | Test PR Ready for Review ETA | Code PR<br>Status |SAI Change | Priority/Conf<br>(High/Low) | Description   | 
 | ------ | ------- | -----|---------| ------------ | ------- |------- |------- |------|------|------|
