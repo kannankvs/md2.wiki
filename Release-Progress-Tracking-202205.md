@@ -10,10 +10,6 @@ Go back to [Roadmap Page](https://github.com/Azure/SONiC/wiki/Sonic-Roadmap-Plan
 | Align crmorch with sai_object_type_get_availability| N/A  |  |Nvidia | TBD | | |  |No<br>PR [942](https://github.com/opencomputeproject/SAI/pull/942) | |Will not require a new SAI API, but vendors will have to implement this API for using this functionality  |
 |  Move Nvidia syncd and pmon to debian11 |  Nvidia | |  |  | Jan 30 | |  | No | | |
 | Dynamic Policy Based Hashing (edit flow) | Jan 30 | |Nvidia |  | | |  | No | | Dynamic policy based hashing with edit flow |
-
-
-
-
 | counter delay via config_db and not via systemd |  | |  |  |  | |  |  | | |
 | Route Flow counters (based on generic counters) |  | |  |  |  | |  |  | | |
 | hostcfgd Redesign-split hostcfgd into multiple services |  | |  |  |  | |  |  | | |
