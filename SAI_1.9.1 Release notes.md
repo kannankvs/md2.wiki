@@ -15,7 +15,7 @@ This PR defines class-based forwarding. It contains two aspects:
 Where member selection is based on the forwarding-class of the packet. saiacl is updated with new type def SAI_ACL_ENTRY_ATTR_ACTION_SET_FORWARDING_CLASS and sainexthopgroup.h with SAI_NEXT_HOP_GROUP_TYPE_CLASS_BASED
 
 
-```````
+````````````````
 
 sainexthopgroup.h
 
@@ -156,7 +156,7 @@ saiport.h
      */
     SAI_PORT_ATTR_QOS_MPLS_EXP_TO_FORWARDING_CLASS_MAP,
 	
-``````````````	
+````````````````	
 
 The PR related to this feature is available at PR#[1193](https://github.com/opencomputeproject/SAI/pull/1193)
 
@@ -166,6 +166,7 @@ The PR related to this feature is available at PR#[1193](https://github.com/open
 A new API saiipsec.h has been added part of this current release to add an attribute for supporting both per SA and GLOBAL counters. Globals are aggregates for ingress and egress direction across all SAs. Per SA stats are directional per SA.
 
 The PR related to this feature is available at PR#[1206](https://github.com/opencomputeproject/SAI/pull/1206)
+
 
 ### Updates to SRv6 programming model and related objects/attributes
 
