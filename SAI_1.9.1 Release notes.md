@@ -156,7 +156,22 @@ saiport.h
      */
     SAI_PORT_ATTR_QOS_MPLS_EXP_TO_FORWARDING_CLASS_MAP,
 	
-````````````````	
+``````````````	
 
 The PR related to this feature is available at PR#[1193](https://github.com/opencomputeproject/SAI/pull/1193)
+
+
+### Adding IPsec support
+
+A new API saiipsec.h has been added part of this current release to add an attribute for supporting both per SA and GLOBAL counters. Globals are aggregates for ingress and egress direction across all SAs. Per SA stats are directional per SA.
+
+The PR related to this feature is available at PR#[1206](https://github.com/opencomputeproject/SAI/pull/1206)
+
+### Updates to SRv6 programming model and related objects/attributes
+
+This implementation will bring SRv6 APIs and attributes in-line with the latest RFCs and SAI MPLS/tunnel pipeline model Also, this implementation doesn't explicitly address the functionality related to Traffic Class, Hop-Limit, ECN marking and load-balancing hash calculation. It's assumed that existing attributes for other IPv6 tunnels will apply to the SRv6 as well.
+
+There are few changes in following API's sainexthop.h, saiobject.h, saisegmentroute.h,  saisrv6.h, saiswitch.h, saitunnel.h and saitypes.h for this implementation
+
+The PR related to this feature is available at PR#[1193](https://github.com/opencomputeproject/SAI/pull/1231)
 
