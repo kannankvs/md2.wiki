@@ -174,8 +174,60 @@ This implementation will bring SRv6 APIs and attributes in-line with the latest 
 
 There are few changes in following API's sainexthop.h, saiobject.h, saisegmentroute.h,  saisrv6.h, saiswitch.h, saitunnel.h and saitypes.h for this implementation
 
-The PR related to this feature is available at PR#[1193](https://github.com/opencomputeproject/SAI/pull/1231)
+The PR related to this feature is available at PR#[1231](https://github.com/opencomputeproject/SAI/pull/1231)
 
 
+### New attribute to start fw broadcast process 
 
+This additional attribute is to support 5-step FW broadcast process. This attribute is only applicable to PHY and its valid when broadcast is enabled. This is mainly used when the design has multiple PHYs and user would like to take advantage of broadcast FW download to save MDIO cycles and time.
+
+````````````````
+
+saiswitch.h 
+
+ /**
+     * @brief Slave MDIO Address list
+     *
+     * Configure list of slave MDIO addresses for firmware download in Broadcast mode.
+     * The sequence for firmware download in broadcast mode is as follows:
+     * 1. For each MDIO master, call sai_create_switch() and pass the list of slave MDIO addresses.
+     * In this step, gearbox will upgrade the firmware on all PHY devices including master and slave.
+     *
+     * 2. Call sai_create_switch() on all slave PHY devices with #SAI_SWITCH_ATTR_FIRMWARE_LOAD_TYPE = SAI_SWITCH_FIRMWARE_LOAD_TYPE_SKIP,
+     * which will already have had their firmware upgraded.
+     *
+     * @type sai_u8_list_t
+     * @flags CREATE_ONLY
+     * @default empty
+     * @validonly SAI_SWITCH_ATTR_FIRMWARE_DOWNLOAD_BROADCAST == true
+     */
+    SAI_SWITCH_ATTR_SLAVE_MDIO_ADDR_LIST,
+
+
+````````````````
+The PR related to this feature is available at PR#[1232](https://github.com/opencomputeproject/SAI/pull/1232)
+
+
+### ISIS trap support for SAI
+
+This feature extends SAI-v1.8 capabilities to support new ISIS header SAI_HOSTIF_TRAP_TYPE_ISIS.
+
+````````````````
+saihostif.h
+
+    /**
+     * @brief Intermediate System-to-Intermediate System (IS-IS) protocol
+     *
+     * Traffic:
+     * L1 IS: 01:80:c2:00:00:14, All Level 1 Intermediate Systems Address
+     * L2 IS: 01:80:c2:00:00:15, All Level 2 Intermediate Systems Address
+     * All IS: 09:00:2b:00:00:05, All Intermediate System Network Entities address
+     *
+     * Default packet action is forward
+     */
+    SAI_HOSTIF_TRAP_TYPE_ISIS = 0x00002014,
+	
+	
+````````````````
+The PR related to this feature is available at PR#[1238](https://github.com/opencomputeproject/SAI/pull/1238)
 
