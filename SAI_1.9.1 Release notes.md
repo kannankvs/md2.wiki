@@ -231,3 +231,421 @@ saihostif.h
 ````````````````
 The PR related to this feature is available at PR#[1238](https://github.com/opencomputeproject/SAI/pull/1238)
 
+
+### Add support for programming My MAC table separately from RIF
+
+RIF Source MAC is used to set the Source MAC address in transmitted packet. It can also be used to match the Destination MAC address in received packet. This proposal provides the capability to program the MAC address used in the receive path.
+
+````````````````
+
+saimymac.h
+
+/**
+ * Copyright (c) 2014 Microsoft Open Technologies, Inc.
+ *
+ *    Licensed under the Apache License, Version 2.0 (the "License"); you may
+ *    not use this file except in compliance with the License. You may obtain
+ *    a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
+ *
+ *    THIS CODE IS PROVIDED ON AN *AS IS* BASIS, WITHOUT WARRANTIES OR
+ *    CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING WITHOUT
+ *    LIMITATION ANY IMPLIED WARRANTIES OR CONDITIONS OF TITLE, FITNESS
+ *    FOR A PARTICULAR PURPOSE, MERCHANTABILITY OR NON-INFRINGEMENT.
+ *
+ *    See the Apache Version 2.0 License for specific language governing
+ *    permissions and limitations under the License.
+ *
+ *    Microsoft would like to thank the following companies for their review and
+ *    assistance with these files: Intel Corporation, Mellanox Technologies Ltd,
+ *    Dell Products, L.P., Facebook, Inc., Marvell International Ltd.
+ *
+ * @file    saimymac.h
+ *
+ * @brief   This module defines SAI My MAC
+ */
+
+#if !defined (__SAIMYMAC_H_)
+#define __SAIMYMAC_H_
+
+#include <saitypes.h>
+
+/**
+ * @brief My MAC entry attribute IDs
+ */
+typedef enum _sai_my_mac_attr_t
+{
+    /**
+     * @brief Start of attributes
+     */
+    SAI_MY_MAC_ATTR_START,
+
+    /**
+     * @brief Priority
+     *
+     * Value must be in the range defined in
+     * \[#SAI_SWITCH_ATTR_MY_MAC_TABLE_MINIMUM_PRIORITY,
+     * #SAI_SWITCH_ATTR_MY_MAC_TABLE_MAXIMUM_PRIORITY\]
+     * (default = #SAI_SWITCH_ATTR_MY_MAC_TABLE_MINIMUM_PRIORITY)
+     *
+     * @type sai_uint32_t
+     * @flags CREATE_AND_SET
+     * @default 0
+     */
+    SAI_MY_MAC_ATTR_PRIORITY = SAI_MY_MAC_ATTR_START,
+
+    /**
+     * @brief Associated Port, LAG object id,
+     * if not specified any port will match
+     *
+     * @type sai_object_id_t
+     * @flags CREATE_ONLY
+     * @objects SAI_OBJECT_TYPE_PORT, SAI_OBJECT_TYPE_LAG
+     * @allownull true
+     * @default SAI_NULL_OBJECT_ID
+     */
+    SAI_MY_MAC_ATTR_PORT_ID,
+
+    /**
+     * @brief Associated Vlan Id,
+     * if not specified any vlan id will match
+     *
+     * @type sai_uint16_t
+     * @flags CREATE_ONLY
+     * @isvlan true
+     * @default 0
+     */
+    SAI_MY_MAC_ATTR_VLAN_ID,
+
+    /**
+     * @brief MAC Address
+     *
+     * @type sai_mac_t
+     * @flags CREATE_ONLY
+     * @default vendor
+     */
+    SAI_MY_MAC_ATTR_MAC_ADDRESS,
+
+    /**
+     * @brief MAC Address Mask
+     *
+     * @type sai_mac_t
+     * @flags CREATE_ONLY
+     * @default vendor
+     */
+    SAI_MY_MAC_ATTR_MAC_ADDRESS_MASK,
+
+    /**
+     * @brief End of attributes
+     */
+    SAI_MY_MAC_ATTR_END,
+
+    /** Custom range base value */
+    SAI_MY_MAC_ATTR_CUSTOM_RANGE_START = 0x10000000,
+
+    /** End of custom range base */
+    SAI_MY_MAC_ATTR_CUSTOM_RANGE_END
+
+} sai_my_mac_attr_t;
+
+/**
+ * @brief Create My MAC entry.
+ *
+ * @param[out] my_mac_id My MAC id
+ * @param[in] switch_id Switch id
+ * @param[in] attr_count Number of attributes
+ * @param[in] attr_list Array of attributes
+ *
+ * @return #SAI_STATUS_SUCCESS on success, failure status code on error
+ */
+typedef sai_status_t (*sai_create_my_mac_fn)(
+        _Out_ sai_object_id_t *my_mac_id,
+        _In_ sai_object_id_t switch_id,
+        _In_ uint32_t attr_count,
+        _In_ const sai_attribute_t *attr_list);
+
+/**
+ * @brief Remove My MAC entry
+ *
+ * @param[in] my_mac_id My MAC Id
+ *
+ * @return #SAI_STATUS_SUCCESS on success, failure status code on error
+ */
+typedef sai_status_t (*sai_remove_my_mac_fn)(
+        _In_ sai_object_id_t my_mac_id);
+
+/**
+ * @brief Set My MAC entry attribute
+ *
+ * @param[in] my_mac_id My MAC id
+ * @param[in] attr Attribute
+ *
+ * @return #SAI_STATUS_SUCCESS on success, failure status code on error
+ */
+typedef sai_status_t (*sai_set_my_mac_attribute_fn)(
+        _In_ sai_object_id_t my_mac_id,
+        _In_ const sai_attribute_t *attr);
+
+/**
+ * @brief Get My MAC entry attribute
+ *
+ * @param[in] my_mac_id My MAC id
+ * @param[in] attr_count Number of attributes
+ * @param[inout] attr_list Array of attributes
+ *
+ * @return #SAI_STATUS_SUCCESS on success, failure status code on error
+ */
+typedef sai_status_t (*sai_get_my_mac_attribute_fn)(
+        _In_ sai_object_id_t my_mac_id,
+        _In_ uint32_t attr_count,
+        _Inout_ sai_attribute_t *attr_list);
+
+/**
+ * @brief My MAC methods table retrieved with sai_api_query()
+ */
+typedef struct _sai_my_mac_api_t
+{
+    sai_create_my_mac_fn                create_my_mac;
+    sai_remove_my_mac_fn                remove_my_mac;
+    sai_set_my_mac_attribute_fn         set_my_mac_attribute;
+    sai_get_my_mac_attribute_fn         get_my_mac_attribute;
+
+} sai_my_mac_api_t;
+
+#endif /** __SAIMYMAC_H_ */
+
+````````````````
+
+````````````````
+
+    /**
+     * @brief Minimum priority for My MAC
+     *
+     * @type sai_uint32_t
+     * @flags READ_ONLY
+     */
+    SAI_SWITCH_ATTR_MY_MAC_TABLE_MINIMUM_PRIORITY,
+
+    /**
+     * @brief Maximum priority for My MAC
+     *
+     * @type sai_uint32_t
+     * @flags READ_ONLY
+     */
+    SAI_SWITCH_ATTR_MY_MAC_TABLE_MAXIMUM_PRIORITY,
+
+    /**
+     * @brief My MAC entries installed on the switch
+     *
+     * @type sai_object_list_t
+     * @flags READ_ONLY
+     * @objects SAI_OBJECT_TYPE_MY_MAC
+     */
+    SAI_SWITCH_ATTR_MY_MAC_LIST,
+
+    /**
+     * @brief Number of My MAC entries installed on the switch
+     *
+     * @type sai_uint32_t
+     * @flags READ_ONLY
+     */
+    SAI_SWITCH_ATTR_INSTALLED_MY_MAC_ENTRIES,
+
+    /**
+     * @brief Number of available My MAC entries
+     *
+     * @type sai_uint32_t
+     * @flags READ_ONLY
+     */
+    SAI_SWITCH_ATTR_AVAILABLE_MY_MAC_ENTRIES,
+
+
+````````````````
+The PR related to this feature is available at PR#[1243](https://github.com/opencomputeproject/SAI/pull/1243)
+
+
+### Allow modification of nexthop member sequence id.
+
+This implementation allows application to modify the sequence ID of the nexthop group member. This allows the application layer to use stateless incrementing indices to specify the ordering while allowing for group modification. The below modification is done in sainexthopgroup.h 
+
+
+````````````````
+sainexthopgroup.h 
+
+SAI_NEXT_HOP_GROUP_TYPE_DYNAMIC_ORDERED_ECMP.
+     *
+     * @type sai_uint32_t
+     * @flags CREATE_AND_SET     <<<<< changed from CREATE_ONLY
+     * @default 0
+     */
+
+````````````````
+
+The PR related to this feature is available at PR#[1247](https://github.com/opencomputeproject/SAI/pull/1247)
+
+
+### Add a trap type for mpls lookup miss
+
+This enhancement is for adding a new trap type for packets discarded due to mpls label lookup miss. One use case for this new trap is to mirror the trapped packets to a host for debug purpose. The below code has been added under saihostif.h
+
+````````````````
+saihostif.h
+
+    /**
+     * @brief MPLS packets discarded due to label lookup miss
+     * (default packet action is drop)
+     */
+    SAI_HOSTIF_TRAP_TYPE_MPLS_LABEL_LOOKUP_MISS = 0x00008002,
+	
+````````````````
+
+The PR related to this feature is available at PR#[1252](https://github.com/opencomputeproject/SAI/pull/1252)
+
+
+### Trap type changes
+
+Few changes in trap has been in saihostif.h file. Added UDP port 6784 for BFD and BFDv6 trap types and added new LDP trap type
+
+````````````````
+saihostif.h 
+
+    /**
+     * @brief Micro BFD traffic (UDP dst port == 6784) to local
+     * router IP address (default packet action is drop)
+     */
+    SAI_HOSTIF_TRAP_TYPE_BFD_MICRO = 0x00004007,
+
+    /**
+     * @brief Micro BFDV6 traffic (UDP dst port == 6784) to local
+     * router IP address (default packet action is drop)
+     */
+    SAI_HOSTIF_TRAP_TYPE_BFDV6_MICRO = 0x00004008,
+
+    /**
+     * @brief LDP traffic (TCP src port == 646 or TCP dst port == 646) to local
+     * router IP address or, (UDP dst port == 646) to the 'all routers on this
+     * subnet' group multicast address (224.0.0.2) (default packet action is drop)
+     */
+    SAI_HOSTIF_TRAP_TYPE_LDP = 0x00004009,
+
+````````````````
+
+The PR related to this feature is available at PR#[1258](https://github.com/opencomputeproject/SAI/pull/1258)
+
+
+### Assign values to enum fields
+
+This implementation  ensures every enum field will have an explicit integer value assigned to it. Insertions can be "in between" (maintains readability) but the next available unused integer value would be used for the new insertions. Thus, once an integer is assigned to an enum field, it does not change with spec revision thereby not breaking warmboot. 
+
+The PR related to this feature is available at PR#[1259](https://github.com/opencomputeproject/SAI/pull/1259)
+
+
+### Add enable/disable option for forwarding pause frame to SAI port 
+
+This enhancement is for the flow control APIs including enable/disable forwarding flow control frame. The below code has been added in saiport.h file.
+
+````````````````
+
+/**
+     * @brief Forward or terminate the global flow control(802.3X) frame
+     *
+     * If true, flow control frames are switched between ports.
+     * If false, flow control frames are terminated by the switch.
+     *
+     * @type bool
+     * @flags CREATE_AND_SET
+     * @default false
+     */
+    SAI_PORT_ATTR_GLOBAL_FLOW_CONTROL_FORWARD,
+
+    /**
+     * @brief Forward or terminate the PFC(802.1Qbb) frame
+     *
+     * If true, flow control frames are switched between ports.
+     * If false, flow control frames are terminated by the switch.
+     *
+     * @type bool
+     * @flags CREATE_AND_SET
+     * @default false
+     */
+    SAI_PORT_ATTR_PRIORITY_FLOW_CONTROL_FORWARD,
+
+
+````````````````
+
+The PR related to this feature is available at PR#[1262](https://github.com/opencomputeproject/SAI/pull/1262)
+
+
+### Fix counter SAI_SWITCH_STAT_ECC_DROP value
+
+This implements the bundle of few fixes for SAI_SWITCH_STAT_ECC_DROP attribute in saiswitch.h. 
+
+The PR related to this feature is available at PR#[1264](https://github.com/opencomputeproject/SAI/pull/1264)
+
+
+### Update SAI_ACL_TABLE_ATTR_ENTRY_LIST value
+
+This enhancement is for setting up of value to 0x2000 which will allow future expansion of acl table fields without changing attr values after SAI_ACL_TABLE_ATTR_FIELD_END. This is upadated in saiacl.h as below.
+
+````````````````
+saiacl.h
+
+SAI_ACL_TABLE_ATTR_ENTRY_LIST = 0x00002000,  <<< value added
+
+````````````````
+
+### Add NVGRE tunnel
+
+This implements the addition of NVGRE tunnel and its attributes in saitunnel.h file
+
+The PR related to this feature is available at PR#[1269](https://github.com/opencomputeproject/SAI/pull/1269)
+
+
+### Update bridge attributes @validonly tag using mixed condition
+
+This is an enhancement on SAI_BRIDGE_ATTR_TYPE in saibridge.h file for @validonly tag using mixed condition to support SAI. The below changes are made as below.
+
+````````````````
+saibridge.h
+
+@validonly SAI_BRIDGE_ATTR_TYPE == SAI_BRIDGE_TYPE_1D and (SAI_BRIDGE_ATTR_UNKNOWN_UNICAST_FLOOD_CONTROL_TYPE == SAI_BRIDGE_FLOOD_CONTROL_TYPE_L2MC_GROUP or SAI_BRIDGE_ATTR_UNKNOWN_UNICAST_FLOOD_CONTROL_TYPE == SAI_BRIDGE_FLOOD_CONTROL_TYPE_COMBINED)
+
+@validonly SAI_BRIDGE_ATTR_TYPE == SAI_BRIDGE_TYPE_1D and (SAI_BRIDGE_ATTR_UNKNOWN_MULTICAST_FLOOD_CONTROL_TYPE == SAI_BRIDGE_FLOOD_CONTROL_TYPE_L2MC_GROUP or SAI_BRIDGE_ATTR_UNKNOWN_MULTICAST_FLOOD_CONTROL_TYPE == SAI_BRIDGE_FLOOD_CONTROL_TYPE_COMBINED)
+
+@validonly SAI_BRIDGE_ATTR_TYPE == SAI_BRIDGE_TYPE_1D and (SAI_BRIDGE_ATTR_BROADCAST_FLOOD_CONTROL_TYPE == SAI_BRIDGE_FLOOD_CONTROL_TYPE_L2MC_GROUP or SAI_BRIDGE_ATTR_BROADCAST_FLOOD_CONTROL_TYPE == SAI_BRIDGE_FLOOD_CONTROL_TYPE_COMBINED)
+
+````````````````
+
+The PR related to this feature is available at PR#[1271](https://github.com/opencomputeproject/SAI/pull/1271)
+
+### Fix description for ACL bind points
+
+This is an update to enable/update ingress ACL table or ACL group filtering by assigning a valid object id. Disable ingress filtering by assigning egress ACL table or ACL group filtering by assigninga valid object id. 
+
+The PR related to this feature is available at PR#[1296](https://github.com/opencomputeproject/SAI/pull/1296)
+
+
+### SRv6 drop reason 
+
+This change simply adds a new drop reason for drops related to IPv6 Segment Routing. It will be useful for debug counters implementation for such drops. The below update have been done in saidebugcounter.h file.
+
+
+````````````````
+saidebugcounter.h
+
+    /**
+     * @brief SRV6 local SID drop
+     *
+     * Packet is dropped due to local SID configuration or incorrect value in SRV6 packet header
+     * e.g.: Local SID packet action is set to SAI_PACKET_ACTION_DROP
+     * Next Header is SRH and Segments Left value is 0 for End, End.X, End.T, End.B* endpoint types
+     * Next Header is not SRH while local SID is configured for packet DA
+     * Segments Left value is not 0 when received packet is destined to S and S is a local SID of type End.D*
+     */
+    SAI_IN_DROP_REASON_SRV6_LOCAL_SID_DROP,
+
+
+````````````````
+
+The PR related to this feature is available at PR#[1306](https://github.com/opencomputeproject/SAI/pull/1306)
+
+
