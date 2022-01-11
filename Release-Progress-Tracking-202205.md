@@ -57,7 +57,7 @@ Go back to [Roadmap Page](https://github.com/Azure/SONiC/wiki/Sonic-Roadmap-Plan
 | SRv6 sBFD, DT46 |  | | Intel/<br> Alibaba  |  |  | |  |  | | |
 | DASH – SAI PTF extension for SmartNIC |  | | Intel  |  |  | |  |  | | |
 | SONiC with P4 DPDK (PNA architecture) – Basic SoftSwitch with DPDK |  | | Intel  |  |  | |  |  | | |
-| Deterministic interface Link bring-up [HLD](https://github.com/Azure/SONiC/blob/323b161349a0c0d6d2319d66026f38536c266990/doc/sfp-cmis/Interface-Link-bring-up-sequence.md) |  | | Cisco  |  |  | | [916](https://github.com/Azure/SONiC/pull/916) |  | | |
+| Deterministic interface Link bring-up <br> [HLD](https://github.com/Azure/SONiC/blob/323b161349a0c0d6d2319d66026f38536c266990/doc/sfp-cmis/Interface-Link-bring-up-sequence.md) |  | | Cisco  |  |  | | [916](https://github.com/Azure/SONiC/pull/916) |  | | |
 
 									
 		
