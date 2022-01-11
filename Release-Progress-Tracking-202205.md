@@ -51,7 +51,13 @@ Go back to [Roadmap Page](https://github.com/Azure/SONiC/wiki/Sonic-Roadmap-Plan
 | Platform support for Edgecore AS7326 | Jan 18 | Feb 1 | Target | Edgecore | Feb 15 | Mar 1 |  | No | | sonic-buildimage changes needed to support AS7326 switch |
 | Platform support for Edgecore AS7816 | Jan 18 | Feb 1 | Target | Edgecore | Feb 15 | Mar 1 |  | No | | sonic-buildimage changes needed to support AS7816 switch |
 | Platform support for Edgecore AS5835 | Jan 18 | Feb 1 | Target | Edgecore | Feb 15 | Mar 1 |  | No | | sonic-buildimage changes needed to support AS5835 switch |
-
+| PINS SAI Extensions |  | | Intel  |  |  | |  |  | | |
+| PINS SAI.P4 enhancements for Layer2 support and VxLAN |  | | Intel  |  |  | |  |  | | |
+| SRv6 policy steering w/ FRR protocols integration |  | | Intel/<br> Alibaba  |  |  | |  |  | | |
+| SRv6 sBFD, DT46 |  | | Intel/<br> Alibaba  |  |  | |  |  | | |
+| DASH – SAI PTF extension for SmartNIC |  | | Intel  |  |  | |  |  | | |
+| SONiC with P4 DPDK (PNA architecture) – Basic SoftSwitch with DPDK |  | | Intel  |  |  | |  |  | | |
+| Deterministic interface Link bring-up [HLD](https://github.com/Azure/SONiC/blob/323b161349a0c0d6d2319d66026f38536c266990/doc/sfp-cmis/Interface-Link-bring-up-sequence.md) |  | | Cisco  |  |  | | [916](https://github.com/Azure/SONiC/pull/916) |  | | |
 
 									
 		
