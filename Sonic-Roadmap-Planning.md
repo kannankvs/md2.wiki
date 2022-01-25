@@ -221,6 +221,13 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |				| Platform support for Edgecore AS7326 |
 | 			 |              |				| Platform support for Edgecore AS7816 |
 | 			 |              |				| Platform support for Edgecore AS5835 |
+|            |              |           	| PINS SAI Extensions | 
+|            |              |           	| PINS SAI.P4 enhancements for Layer2 support and VxLAN | 
+|            |              |             	| SRv6 policy steering w/ FRR protocols integration |
+|            |              |             	| SRv6 sBFD, DT46 |  | | Intel/<br> Alibaba  | 
+|            |              |             	| DASH – SAI PTF extension for SmartNIC | 
+|            |              |             	| SONiC with P4 DPDK (PNA architecture) – Basic SoftSwitch with DPDK | 
+|            |              |             	| Deterministic interface Link bring-up |
 | Backlog    |              |               |                 |
 |          	 |              |               | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA20Improvements/AAA%20Improvements.md) |
 | 			 |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
