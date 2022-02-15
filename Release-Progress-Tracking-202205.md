@@ -7,8 +7,8 @@ Go back to [Roadmap Page](https://github.com/Azure/SONiC/wiki/Sonic-Roadmap-Plan
 | ------ | ------- | -----|---------| ------------ | ------- |------- |------- |------|------|------|
 | NVGRE/GRE | Scheduled on 10/12 | |Nvidia | Intel/<br>Dell |  | | [869](https://github.com/Azure/SONiC/pull/869) |Yes| |NVGRE is a Layer 3 tunneling protocol that utilizes a standard GRE header to encapsulate a Layer 2 packet.   |
 | System with zero port support| N/A | |Nvidia |Juniper | Jul 13:<br> ready | | [900](https://github.com/Azure/SONiC/pull/900) |No| | Allows to bring up system and finish the init flow |
-| Align crmorch with sai_object_type_get_availability| N/A  |  |Nvidia | TBD | | |  |No<br>PR [942](https://github.com/opencomputeproject/SAI/pull/942) | |Will not require a new SAI API, but vendors will have to implement this API for using this functionality  |
-| Move Nvidia syncd and pmon to debian11 |  | Nvidia | |  | Jan 30 | |  | No | | |
+| Align crmorch with sai_object_type_get_availability| N/A | | Nvidia | TBD | | |  |No<br>PR [942](https://github.com/opencomputeproject/SAI/pull/942) | |Will not require a new SAI API, but vendors will have to implement this API for using this functionality  |
+| Move Nvidia syncd and pmon to Debian11- "Bullseye" | N/A | | Nvidia |  | | Jan 30 |  |No | | Migrate syncd and pmon containers to Debian 11 - "Bullseye" |
 | Dynamic Policy Based Hashing (edit flow) | Jan 30 | |Nvidia |  | | |  | No | | Dynamic policy based hashing with edit flow |
 | counter delay via config_db and not via systemd | 30-Dec | NA | Nvidia |  | Feb 28  |NA |  | No | | |
 | Route Flow counters (based on generic counters) |  | | Nvidia |  | Mar 15 | Mar 30 | | Yes [Need this API  implemented](https://github.com/opencomputeproject/SAI/blob/master/doc/SAI-Proposal-Generic-Counters.md) |  | | Pool of generic counters that can be attached to dynamic entries for a better visibility and debuggability|
