@@ -62,32 +62,7 @@ Go back to [Roadmap Page](https://github.com/Azure/SONiC/wiki/Sonic-Roadmap-Plan
 | DASH – SAI PTF extension for SmartNIC | Mar 15 | Mar 15 | Intel  |  | Mar 30 | Mar 30 |  | No | | |
 | SONiC with P4 DPDK (PNA architecture) – Basic SoftSwitch with DPDK | Apr 15 | Apr 15 | Intel  |  | Apr 15 |  Apr 15 |  | No | | |
 | Deterministic interface Link bring-up <br> [HLD](https://github.com/Azure/SONiC/blob/323b161349a0c0d6d2319d66026f38536c266990/doc/sfp-cmis/Interface-Link-bring-up-sequence.md) | Reviewed on Jan 18 | | Cisco  | Nvidia <br> (dgsudharsan) |  | | [916](https://github.com/Azure/SONiC/pull/916) |  | | have determinstic approach for Interface link bring-up sequence and workflows for use-cases around it |
-| Migrate Docker images to Debian "Bullseye" |   | |   |  |  | |  |  | | Community help is required. <br>
-items w/o owner listed need help from community to cover. Please add your corp name at the end of each container if you want to contribute any pink container. Thanks.<br>
-· docker-base-buster (msft) <br>
-· docker-config-engine-buster (msft)<br>
-· docker-swss-layer-buster (msft)<br>
-· docker-database (msft)<br>
-· docker-fpm-frr (brcm)<br>
-· docker-lldp (nvidia?)<br>
-· docker-macsec (msft)<br>
-· docker-mux (msft)<br>
-· docker-nat (intel)<br>
-· docker-orchagent <br>
-· docker-platform-monitor (nvidia)<br>
-· docker-router-advertiser <br>
-· docker-sflow (Dell?)<br>
-· docker-snmp <br>
-· docker-sonic-mgmt-framework (Dell ?) <br>
-· docker-teamd (nvidia?)<br>
-· docker-sonic-telemetry (Dell?)<br>
-· docker-syncd-<platform>(platform owner)<br>
-· docker-pmon-<platform>(platform owner)<br>
-· docker-gbsyncd-credo (arista?)<br>
-· docker-dhcp-relay (msft)<br>
-· docker-restapi (msft)<br>
-· docker-sonic-p4rt (google)<br>
-· docker-pde (brcm)<br> |
+| Migrate Docker images to Debian "Bullseye" |   | |   |  |  | |  |  | | Community help is required. <br> items w/o owner listed need help from community to cover. Please add your corp name at the end of each container if you want to contribute any pink container. Thanks.<br> · docker-base-buster (msft) <br> · docker-config-engine-buster (msft)<br> · docker-swss-layer-buster (msft)<br> · docker-database (msft)<br> · docker-fpm-frr (brcm)<br> · docker-lldp (nvidia?)<br> · docker-macsec (msft)<br> · docker-mux (msft)<br> · docker-nat (intel)<br> · docker-orchagent <br> · docker-platform-monitor (nvidia)<br> · docker-router-advertiser <br> · docker-sflow (Dell?)<br> · docker-snmp <br> · docker-sonic-mgmt-framework (Dell ?) <br> · docker-teamd (nvidia?)<br> · docker-sonic-telemetry (Dell?)<br> · docker-syncd-<platform>(platform owner)<br> · docker-pmon-<platform>(platform owner)<br> · docker-gbsyncd-credo (arista?)<br> · docker-dhcp-relay (msft)<br> · docker-restapi (msft)<br> · docker-sonic-p4rt (google)<br> · docker-pde (brcm)<br> |
 									
 		
  										
