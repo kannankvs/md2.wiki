@@ -263,7 +263,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | App extension with warmboot awareness |
 | 			 |              |               | App extension with Orchagent/SWSS |
 |		     |			    | 				| [BGP Add Path](https://tools.ietf.org/rfc/rfc7911.txt) |
-| 			 |              |				| BGP config incremental update |
 |		     |			    | 				| [BGP ExtComm](https://tools.ietf.org/rfc/rfc4360.txt) |
 |		     |			    | 				| [BGP Link bandwidth ExtComm](https://tools.ietf.org/pdf/draft-ietf-idr-link-bandwidth-07.pdf) |
 |            |              |               | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)| 
@@ -294,7 +293,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Klish CLI for show-tech support](https://github.com/Azure/SONiC/blob/d0986fb74c0210bb4661ede3674ca2a7eb367432/doc/mgmt/SONiC%20Management%20Framework%20Show%20Techsupport%20HLD.md)  |
 | 			 |              |               | Kubernetes enhancements |
 | 			 |              |               | [LAG Support for Chassis](https://github.com/Azure/SONiC/blob/332ca53d938e0df24c78d76bcf1117d896ed2683/doc/voq/lag_hld.md)
-| 			 |              |               | Link Training	|
 |            |              |               | L2 Dot1Q tunneling support |
 | 			 |              |               | libebpf support and usage |
 | 			 |              |               | [MACSec support in Chassis](https://github.com/Pterosaur/SONiC/blob/fdbaa116fdc4579c67974e70efcce3c882801fcf/doc/macsec/MACsec_hld.md) |
