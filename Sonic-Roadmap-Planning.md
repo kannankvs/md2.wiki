@@ -46,7 +46,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				|Teamd warm-restart |
 |			 |				|				|S3IP sysfs |
 |			 |				|				|				  |
-|SONiC.202205| 05/31/2022   |  SAI 1.10.2   | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202205) |
+|SONiC.202205| 05/31/2022   | SAI 1.10.2    | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202205) |
 | 			 |              |				| NVGRE/GRE |
 | 			 |              |				| Align crmorch with sai_object_type_get_availability| 
 | 			 |              |				| Move Nvidia syncd and pmon to debian11 | 
