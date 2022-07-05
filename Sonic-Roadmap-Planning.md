@@ -46,7 +46,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				|Teamd warm-restart |
 |			 |				|				|S3IP sysfs |
 |			 |				|				|				  |
-|SONiC.202205| 05/31/2022   |SAI 1.10.2     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202205) |
+|SONiC.202205| 05/31/2022   | SAI1.10.2     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202205) |
 | 			 |              |				| NVGRE/GRE |
 | 			 |              |				| Align crmorch with sai_object_type_get_availability| 
 | 			 |              |				| Move Nvidia syncd and pmon to debian11 | 
@@ -84,7 +84,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |             	| Deterministic interface Link bring-up |
 | 			 |              |				| Docker image on Bulleyes |
 |			 |				|				|				  |
-|SONiC.202111| 11/30/2021   |   SAI 1.9.1   | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202111) |
+|SONiC.202111| 11/30/2021   |   SAI1.9.1   | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202111) |
 | 			 |              |               |[ACL orch redesign](https://github.com/Azure/SONiC/pull/857) |
 | 			 |              |               |[App extension CLI generation tool](https://github.com/Azure/SONiC/pull/780) |
 | 			 |              |               |[Automatic tech support and core dump creation](https://github.com/Azure/SONiC/pull/818) |
@@ -114,7 +114,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               |[Upgrade  SONiC init flow](https://github.com/Azure/SONiC/pull/871) |
 | 			 |              |               |VXLAN src port configuration |
 |			 |				|				|				  |
-|SONiC.202106| 06/30/2021   |    SAI 1.8.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202106_Release_Notes.md) |  |
+|SONiC.202106| 06/30/2021   |    SAI1.8.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202106_Release_Notes.md) |  |
 | 			 |              |               |  Add FRR running configuration to tech support |
 | 			 |              |               | [Broadcom silicon common config](https://github.com/Azure/SONiC/pull/699) |
 | 			 |              |               | [Dynamic policy based hashing](https://github.com/Azure/SONiC/blob/6af2959ee5829f801409fc833389e78802d5258a/doc/pbh/pbh-design.md) | 
@@ -132,7 +132,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Enhanced xcrvd SFP error flow HLD](https://github.com/Azure/SONiC/pull/586) |
 | 			 |              |               | [Entity sensor MIB extension](https://github.com/Azure/SONiC/pull/766)  |
 |			 |				|				|				  |
-|SONiC.202012| 12/31/2020   |    SAI 1.7.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202012), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202012_Release_Notes.md) |
+|SONiC.202012| 12/31/2020   |    SAI1.7.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202012), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202012_Release_Notes.md) |
 |            |              |               | [Consistent ECMP support (fine grain ECMP)](https://github.com/anish-n/SONiC/blob/e5cdb3d9337026a98d6be5d558126926a4e959e4/doc/ecmp/fine_grained_next_hop_hld.md) |
 |            |              |               | Console Support for SONiC (Hardware)|
 |            |              |               | Console Support for SONiC (SSH forwarding)|
