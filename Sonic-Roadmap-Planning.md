@@ -261,6 +261,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | One Image                          |
 | 			 |              |               |                 |
 | Backlog    |              |               |                 |
+| 			 |              |				| 400G DR support |
 |          	 |              |               | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA20Improvements/AAA%20Improvements.md) |
 | 			 |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
 | 			 |              |               | ACL UDF |
@@ -281,6 +282,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Distributed VOQ architecture HLD](https://github.com/Azure/SONiC/blob/a9b221e3252e5ef3a45d18f615c23d3794f39a5b/doc/voq/voq_hld.md)
 | 			 |              |               | Deprecating Python2 platform daemons |
 | 			 |              |               | DHCP relay IPv6 support |
+| 			 |              |				| Docker image on Bulleyes |
 | 			 |              |               | DPB Reconcile |
 | 			 |              |               | Dynamic CoPP reconcile | 
 | 			 |              |               | Enabling IS-IS in the dataplane |
