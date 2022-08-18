@@ -7,7 +7,7 @@
  
  2) Members are expected to follow the [code of conduct](https://github.com/Azure/SONiC/blob/master/CODE_OF_CONDUCT.md) and agree.
  
- 3) Members are welcome to join the [mailing list](https://azure.github.io/SONiC/contact.html) and start attending the weekly discussion on the ongoing activities to contribute. 
+ 3) Members are welcome to join the [mailing list](https://sonic-net.github.io/SONiC/contact.html) and start attending the weekly discussion on the ongoing activities to contribute. 
  
  4) Members are welcome to join the [sub work groups](https://azure.github.io/SONiC/workgroups.html) and contribute.
  
@@ -15,9 +15,9 @@
  
 
 # Legal
-We welcome everyone to contribute to SONiC project. A Contribution License Agreement(CLA) is required before you making a contribution to the open source project. 
+We welcome everyone to contribute to SONiC project. A Individual Contributor License Agreement(ICLA) is required before you making a contribution to the open source project. 
 
-Please follow the process and sign the CLA [here](https://cla.microsoft.com). Thanks for your support.
+Please follow the process and sign the ICLA [here](https://docs.linuxfoundation.org/lfx/easycla). You will get the sign link when you submit your first PR. Thanks for your support.
 
 
 # How to Contribute
@@ -55,9 +55,9 @@ Members are welcome to capture the SONiC deployment scenarios as well as the use
 
 ### Design
 1. Create the file as MD (markdown) format;
-2. Send as a pull request to https://github.com/Azure/SONiC/pulls;
+2. Send as a pull request to https://github.com/sonic-net/SONiC/pulls;
 3. Go through community design review;
-4. Once approved, the doc will be merged to https://github.com/Azure/SONiC repo;
+4. Once approved, the doc will be merged to https://github.com/sonic-net/SONiC repo;
 5. The doc will be published on SONiC WiKi;
 
 ###  Code
@@ -67,7 +67,7 @@ Members are welcome to capture the SONiC deployment scenarios as well as the use
 4. Members should inform the community if a new repository is created the feature.
 5. Code has to be in file format such as python, C/C++, ruby, etc.,
 6. Go through community for code review.
-7. Once approved, the code will be merged to https://github.com/Azure/SONiC repo.
+7. Once approved, the code will be merged to https://github.com/sonic-net/SONiC repo.
 
 Repositories  
 Members should pull a separate private branch from the master branch in an appropriate repository. There are various code repository available such as sonic-buildimage, sonic-utilities, sonic-swss, sonic-build-system etc. Members should ensure that the owned feature is updated in  the right repository to add the development code and its corresponding HLD document.
@@ -79,11 +79,11 @@ Members should pull a separate private branch from the master branch in an appro
 4. The release tracking sheet should be updated periodically to ensure the status of the ongoing release. 
 5. Release notes will be issued upon successful release for the completed features.
 6. Any feature that is not completed before the branching will be considered for next release.
-7. For further details about the SONiC release train click [here](https://github.com/Azure/SONiC/blob/c0a9d59eb2774c22fabd2e1263bcb27f169d9a66/doc/release_train.md)
+7. For further details about the SONiC release train click [here](https://github.com/sonic-net/SONiC/blob/c0a9d59eb2774c22fabd2e1263bcb27f169d9a66/doc/release_train.md)
 
 ## Pull Request Process
 Find below the steps to raise a Pull Request for the HLD document as well as for the development Code.
-1. Fork the repository in which you want to make the changes. For example, if you want to make changes in sonic-buildimage, go to https://github.com/Azure/sonic-buildimage and click "Fork". If you have already forked that repository, you can either rebase your forked repository (to sync it to the latest repo), or, you can delete your forked repository and fork afresh.
+1. Fork the repository in which you want to make the changes. For example, if you want to make changes in sonic-buildimage, go to https://github.com/sonic-net/sonic-buildimage and click "Fork". If you have already forked that repository, you can either rebase your forked repository (to sync it to the latest repo), or, you can delete your forked repository and fork afresh.
 2. Clone your forked repository and go to the base directory
    Example: https://github.com/Your_Username/sonic-buildimage.git
             cd sonic-buildimage
@@ -99,11 +99,13 @@ Find below the steps to raise a Pull Request for the HLD document as well as for
 9. Push the changes to your forked repository. This will push all your changes to your branch inside your forked repository.
    Example: git push --set-upstream origin your_branchname
 10. Go to your repository in the webpage (example: https://github.com/Your_Username/sonic-buildimage) where you will see the option for creating the pull request. It will show the recent push that you had done and it will have an option for "Compare And Pull Request". Click the same and create the pull request.
-11. Provide all details in the pull request and raise it.
-12. Follow-up with community for review. Address review comments and follow-up with repository owners for merging the pull request.
-13. Use HLD PR to track all the related code PRs, example - [PR#806](https://github.com/Azure/SONiC/pull/806)
+11. Ensure to add label/tag for the feature raised. example - [PR#2174](https://github.com/sonic-net/sonic-utilities/pull/2174)
+12. Provide all details in the pull request and raise it.
+13. Follow-up with community for review. Address review comments and follow-up with repository owners for merging the pull request.
+14. Use HLD PR to track all the related code PRs, example - [PR#806](https://github.com/Azure/SONiC/pull/806)
 
-The below example [PR#806](https://github.com/Azure/SONiC/pull/806) defines the md format followed in updating the HLD PR's within the code PRs.
+The below example [PR#806](https://github.com/sonic-net/SONiC/pull/806) defines the md format followed in updating the HLD PR's within the code PRs.
+
 
 ```
 MD file format to be followed in HLD PR for updating the Code PR's :
@@ -126,11 +128,11 @@ The above MD file format updation will be reflected in HLD PR page as shown belo
 
 ```
 
-![Code PR Page View](images/PR_example.png)
+![Code PR Page View](images/pr_example.png)
 
 
 ## How to file an Issue ?
-1. Issues should be filed under https://github.com/Azure/sonic-buildimage/issues;
+1. Issues should be filed under https://github.com/sonic-net/sonic-buildimage/issues;
 2. Please fill the template as 
     - Description
     - Steps to reproduce the issue:
@@ -143,8 +145,8 @@ The above MD file format updation will be reflected in HLD PR page as shown belo
 
 ## Design Spec
 1. Create the file as MD (markdown) format;
-2. Send as a pull request to https://github.com/Azure/SONiC/pulls;
+2. Send as a pull request to https://github.com/sonic-net/SONiC/pulls;
 3. Go through community design review;
-4. Once approved, the doc will be merged to https://github.com/Azure/SONiC repo;
+4. Once approved, the doc will be merged to https://github.com/sonic-net/SONiC repo;
 5. The doc will be published on SONiC WiKi;
 
