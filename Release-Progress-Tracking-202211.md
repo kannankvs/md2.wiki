@@ -5,7 +5,7 @@ Go back to [Roadmap Page](https://github.com/Azure/SONiC/wiki/Sonic-Roadmap-Plan
 
 | Feature| HLD<br/>Review<br/>Date | Test Plan Ready for Review ETA | Owner| Code<br>Review<br>Owner| Code<br>Review<br>Date | Test PR Ready for Review ETA | Design/<br>Code<br>Master<br>PR|SAI Change | Priority/Conf<br>(High/Low) | Description   | 
 | ------ | ------- | -----|---------| ------------ | ------- |------- |------- |------|------|------|
-| OSFP Transceiver monitoring |  | |Nvidia | |  | |  | | | Native support for 400G (8x50G PAM-4)  |
+| OSFP Transceiver monitoring |  | |Nvidia | MSFT |  | | [10317](https://github.com/sonic-net/sonic-buildimage/pull/10317)  |No | | Native support for 400G (8x50G PAM-4)  |
 | RJ-45 |  | |Nvidia | |  | | [10299](https://github.com/Azure/sonic-buildimage/pull/10299); [2112](https://github.com/Azure/sonic-utilities/pull/2112); [2111](https://github.com/Azure/sonic-utilities/pull/2111); [2110](https://github.com/Azure/sonic-utilities/pull/2110) & [247](https://github.com/Azure/sonic-snmpagent/pull/247) | | | Native support for RJ-45. Support will be reflected in multiple repos: sonic-buildimage, sonic-utilities, sonic-snmpagent |
 | Bulk counters |  | |Nvidia | Intel |  | 6/30/22 |  | Implementation of the SAI API: Get_Bulk_Stats [1352](https://github.com/opencomputeproject/SAI/pull/1352) | | Native support for 400G (8x50G PAM-4)  |
 | Setting RIF loopback action to drop |  | |Nvidia | Intel |  | 5/31/22 |  | | | Add configuration field to RIF schema (Port, Vlan, and PortChannel) to set a packet loopback action.  |
