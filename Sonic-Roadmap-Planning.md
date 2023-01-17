@@ -4,7 +4,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 
 | Release      | Release Date | SAI version | Features Included                  |
 |--------------|--------------|-------------|------------------------------------|
-|SONiC.202305| 05/31/2023   |  TBD          | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202305) |
+|SONiC.202305| 05/31/2023   |  TBD          | [Progress Tracking](https://github.com/orgs/sonic-net/projects/8) |
 |			 |				|				| Add new YANG models for IS-IS/SR/MPLS configs and telemetry | 
 |			 |				|				| Add SNMP view to filter MIB browsing | 
 |			 |				|				| Adding IS-IS and SR/MPLS from FRR | 
