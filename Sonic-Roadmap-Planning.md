@@ -9,8 +9,8 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				| Add SNMP view to filter MIB browsing | 
 |			 |				|				| Adding IS-IS and SR/MPLS from FRR | 
 |			 |				|				| ASIC Firmware update mechanism | 
-|			 |				|				| Auto tech support w/orchagent abort case | 
-|			 |				|				| Build Time Improvement Version Caching Support | 
+|			 |				|				| [Auto tech support w/orchagent abort case](https://github.com/vivekrnv/SONiC/blob/cabbac08f54246dd61a1f65dec320f9a08deb721/doc/auto_techsupport/auto_techsupport_and_coredump_mgmt.md) | 
+|			 |				|				| [Build Time Improvement Version Caching Support](https://github.com/sonic-net/SONiC/blob/master/doc/sonic-build-system/build-enhancements.md) | 
 |			 |				|				| Chassis - execute Line card cmds from Sup remotely | 
 |			 |				|				| ConfigDB 100% YANG model | 
 |			 |				|				| DASH Infra | 
@@ -19,10 +19,10 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				| ECN and WRED statistics | 
 |			 |				|				| Egress sFlow | 
 |			 |				|				| Factory reset | 
-|			 |				|				| FIB Suppress Announcements of Routes Not Installed in HW | 
-|			 |				|				| Generic Hash - ECMP and LAG hashing and IP fields | 
-|			 |				|				| Github Project Adoption Guideline and Sample Feature - PLEASE READ | 
-|			 |				|				| HLD for changing teamd expiry timer | 
+|			 |				|				| [FIB Suppress Announcements of Routes Not Installed in HW](https://github.com/sonic-net/SONiC/blob/3ae161c4efa4ccab8443d90de3adfd4e7bfc9701/doc/BGP/BGP-supress-fib-pending.md) | 
+|			 |				|				| [Generic Hash - ECMP and LAG hashing and IP fields](https://github.com/sonic-net/SONiC/blob/1235e84d925308eaf80b926fc802c832e7fb688b/doc/hash/hash-design.md) | 
+|			 |				|				| [Github Project Adoption Guideline and Sample Feature - PLEASE READ](https://github.com/sonic-net/SONiC/blob/master/doc/vxlan/EVPN/EVPN_VXLAN_HLD.md) | 
+|			 |				|				| [HLD for changing teamd expiry timer](https://github.com/sonic-net/SONiC/blob/3db118541214e52b48699dd2d5742438712496cb/doc/lag/Increasing%20LACP%20PDU%20timeout%20during%20warm-reboot.md) | 
 |			 |				|				| IEEE 802.1s – Multiple Spanning Tree Support | 
 |			 |				|				| IS-IS and OSPF routing support | 
 |			 |				|				| Link and node path protection | 
@@ -31,33 +31,33 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				| MacSec  fallback key  support | 
 |			 |				|				| MMU incremental config update | 
 |			 |				|				| Operator security profile | 
-|			 |				|				| Orch Agent Stability Enhancement | 
+|			 |				|				| [Orch Agent Stability Enhancement](https://github.com/vivekrnv/SONiC/blob/cabbac08f54246dd61a1f65dec320f9a08deb721/doc/auto_techsupport/auto_techsupport_and_coredump_mgmt.md) | 
 |			 |				|				| PDDF S3IP Compliant SysFS Path Support | 
 |			 |				|				| PINS Generic SAI Extensions - Cross Referencing of dynamic PINS Extensions objects with SAI objects | 
 |			 |				|				| PINS Generic SAI Extensions resource monitoring support | 
 |			 |				|				| P-NAC (Port based Network Access Control) | 
 |			 |				|				| Port auto-negotiation status | 
-|			 |				|				| Port Init Profile (Port Bulk) | 
-|			 |				|				| Preserve CoPP table during fastboot | 
+|			 |				|				| [Port Init Profile (Port Bulk)](https://github.com/sonic-net/SONiC/blob/master/doc/port-profile-init/port-profile-init-design.md) | 
+|			 |				|				| [Preserve CoPP table during fastboot](https://github.com/sonic-net/SONiC/blob/master/doc/copp/Preserve_COPP_tables_to_improve_fast-reboot.md) | 
 |			 |				|				| Qumram-MX support | 
-|			 |				|				| Reproducible SONiC web server population script | 
+|			 |				|				| [Reproducible SONiC web server population script](https://github.com/sonic-net/SONiC/blob/master/doc/sonic-build-system/web_file_server_population_script.md) | 
 | 			 |              |               | [SAG](https://github.com/Azure/SONiC/pull/837) | 
-|			 |				|				| SONiC YANG RADIUS Server and RADIUS table | 
+|			 |				|				| [SONiC YANG RADIUS Server and RADIUS table](https://github.com/sonic-net/sonic-buildimage/blob/master/src/sonic-yang-models/doc/Configuration.md) | 
 |			 |				|				| SR-MPLS support | 
 |			 |				|				| SRv6 DCI | 
 |			 |				|				| SRv6 Orchagent support for FRR integration in SONiC | 
-|			 |				|				| SSH global config |  
-|			 |				|				| Standalone local clock setting | 
+|			 |				|				| [SSH global config](https://github.com/sonic-net/SONiC/blob/b55bbfee4fd640a735e13e7e5de0461b22b0b553/doc/ssh_config/ssh_config.md) |  
+|			 |				|				| [Standalone local clock setting](https://github.com/sonic-net/SONiC/blob/0ab39a3eaece239bbcfc23e73525c954a075096c/doc/Clock%20commands/clock_managment_hld.md) | 
 |			 |				|				| Support PCEP (pathd daemon from FRR) and BFD protocols | 
 |			 |				|				| Switchport Mode Hybrid Support | 
-|			 |				|				| Third Party Container Management | 
+|			 |				|				| [Third Party Container Management](https://github.com/sonic-net/SONiC/blob/277683dd5bfb8eda7b388bf02f145d339f5758f5/doc/sonic-application-extension/tpcm_app_ext.md) | 
 |			 |				|				| Time-based ACL HLD | 
 |			 |				|				| Traffic Management | 
 |			 |				|				| Two-Way Active Measurement Protocol (TWAMP) Light | 
 |			 |				|				| UMF Management Infra Enhancement | 
 |			 |				|				| UMF Subscription Infra | 
-|			 |				|				| Uploading logs to remote syslog server | 
-|			 |				|				| User Management (RBAC) | 
+|			 |				|				| [Uploading logs to remote syslog server](https://github.com/sonic-net/SONiC/blob/master/doc/syslog/syslog-design.md) | 
+|			 |				|				| [User Management (RBAC)](https://github.com/sonic-net/SONiC/blob/ba44e494ce347cb7fc696417222662577090e216/doc/user_mgmt/user_mgmt_hld.md) | 
 |			 |				|				| V4/V6 L3 ACL optimization | 
 |			 |				|				| vlan management improvement | 
 |			 |				|				| YANG model enhancement | 
