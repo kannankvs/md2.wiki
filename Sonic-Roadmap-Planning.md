@@ -69,7 +69,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				|[Bulk counters](https://github.com/sonic-net/SONiC/blob/master/doc/bulk_counter/bulk_counter.md) | 
 |			 |				|				| Bullseye Docker Migration - FRR, PDE, BRCM Platform, ICCPD |
 |			 |				|				|[Build Time Improvement](https://github.com/sonic-net/SONiC/blob/master/doc/sonic-build-system/build-enhancements.md) | 
-|			 |				|				| General config CLI validation by YANG model |  
+|			 |				|				| [General config CLI validation by YANG model](https://github.com/sonic-net/SONiC/blob/master/doc/config_yang_validation/config_db_yang_validation.md) |  
 |			 |				|				| [gNMI interface for config](https://github.com/sonic-net/SONiC/blob/master/doc/mgmt/gnmi/SONiC_GNMI_Server_Interface_Design.md)  | 
 |			 |				|				|[Incremental port configuration update](https://github.com/sonic-net/SONiC/blob/master/doc/port_auto_neg/port-auto-negotiation-design.md) | 
 |			 |				|				|[Link Training](https://github.com/ds952811/SONiC/blob/5b8291a3c2770b84ebb1827f037c123201cb4745/doc/port_link_training/port-link-training-design.md) | 
