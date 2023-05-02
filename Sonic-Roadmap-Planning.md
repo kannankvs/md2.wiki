@@ -48,7 +48,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				| [Uploading logs to remote syslog server](https://github.com/sonic-net/SONiC/blob/master/doc/syslog/syslog-design.md) | 
 |			 |				|				| [User Management (RBAC)](https://github.com/sonic-net/SONiC/blob/ba44e494ce347cb7fc696417222662577090e216/doc/user_mgmt/user_mgmt_hld.md) | 
 |			 |				|				| V4/V6 L3 ACL optimization | 
-
 |			 |				|				|				  |
 |SONiC.202211| 11/30/2022   |  SAI1.11.0    | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202211) |
 |			 |				|				| [Add syslog message rate limit configuration per container](https://github.com/sonic-net/SONiC/blob/master/doc/syslog/syslog-rate-limit-design.md) |
